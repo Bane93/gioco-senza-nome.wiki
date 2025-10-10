@@ -22,6 +22,7 @@ Identifica il tipo di unità e può essere:
 ## TURNI
 I turni iniziano dal giocatore che ha effettuato il tiro più alto.
 Il turno si suddivide in 4 sotto-fasi:
+
 •	fase iniziale
 •	fase di movimento
 •	fase di attacco
@@ -36,11 +37,26 @@ Fase di attacco: in questa fase il giocatore può dichiarare nell’ordine che p
 
 
 attacco e difesa
+attacco
 Il giocatore di turno decide la pedina avversaria che intende attaccare ed il tipo di attacco che intende effettuare (Ranged o Melee); possono partecipare all’attacco tutte le pedine che hanno il tipo di attacco dichiarato e che soddisfano i requisiti di gittata.
-Per ogni pedina che partecipa all’attacco il giocatore prende il dado di attacco di quella pedina e lo inserisce nel pool di lancio; per ogni attacco possono essere presi i dadi da massimo tre pedine. 
-Il risultato del dado più alto e quello sarà il risultato valido pera il danno
-specificare che in caso di dadi doppi es 2d4 i dadii vanno considerati per coppie.
+Per ogni pedina che partecipa all’attacco il giocatore prende il dado di attacco di quella pedina e lo inserisce nel pool di lancio; per ogni attacco possono essere presi i dadi da massimo tre pedine.
+In caso che una pedina lancia più dadi assicurarsi che i dadi di quella pedina non vengano confusi con altri
+Il risultato del dado più alto (o dei dadi più alti se una pedina lanciava 2+ Dadi)e quello sarà il risultato valido per il danno
+specificare che in caso di dadi doppi es 2d4 i dadii vanno considerati per coppie .
 
-Il giocatore in difesa lancia il proprio dado di attacco; SE:
-•	il dado in difesa è  superiore; vince la difesa e nessuna pedina muore.
-•	Il dado di attacco è superiore; l’attacco è andato a buon fine e la pedina in difesa muore.
+difesa
+il giocatore in difesa se ha una pedina confinante alleata ottiene un bonus +1 al dado di difesa.
+Il valore del danno di Difesa con gli eventuali modificatori è il valore di Difesa.
+
+risultato attacco
+Si sottrae il risultato del val Attacco al risultato val difesa.
+attacco è superiore; l’attacco è andato a buon fine e la pedina subisce i danni.
+il dado in difesa è  superiore; vince la difesa e il giocatore in dif pedina subisce i danni alla pedina scelta dall'avv.
+
+eccezione.
+le ranged non danno il bonus in difesa.
+
+
+## att opportunità
+
+## caselle controllo
