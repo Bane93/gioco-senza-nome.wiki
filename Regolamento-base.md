@@ -3,39 +3,21 @@ Le carte esercito costituiscono le tue truppe e il tuo eroe
 <img width="1004" height="721" alt="immagine" src="https://github.com/user-attachments/assets/87c5d312-8807-4c23-8aa3-fcd5a3ff26aa" />
 
 Zombie Azteco è il nome dell’unità e permette di individuare la/e miniature di riferimento;
-
-<img width="122" height="115" alt="immagine" src="https://github.com/user-attachments/assets/e387a813-2c0e-4a65-98e4-3488c9059a94" />
-Il numero scritto all’interno del simbolo rappresenta i Punti ferita, Cioè il numero di danni che l’unità deve subire prima di morire
-
-<img width="125" height="125" alt="immagine" src="https://github.com/user-attachments/assets/c40dc848-d98d-4572-86b8-ce7c93d3595c" />
-Indica che l’unità può attaccare le unità che occupano le caselle adiacenti la casella occupata dalla miniatura;
-
-<img width="125" height="125" alt="immagine" src="https://github.com/user-attachments/assets/64f5dd7e-a72f-4363-ad63-bdefe1dd4b19" />
-Indica che l’unità non può attaccare le unità che occupano una delle caselle adiacenti la casella occupata dalla miniatura;
-
-<img width="125" height="125" alt="immagine" src="https://github.com/user-attachments/assets/13881276-338a-4e89-bb4b-a8b960479972" />
-rappresenta la gittata, cioè il numero massimo di caselle che l’unità può colpire con un gli attacchi; “1” è identificativo delle 6 caselle circostanti la posizione della miniatura attaccante.
-
-<img width="125" height="125" alt="immagine" src="https://github.com/user-attachments/assets/75bf3469-7fed-4592-aa73-5455e9208f17" />
-indica il numero di caselle in cui l’unità può spostarsi nel turno di movimento
-Rinascita La presenza di una parola chiave indica che l’unità possiede un’abilità.
-Leggi il retro della carta o consulta il regolamento per una spiegazione più dettagliata
+* Il numero scritto all’interno del simbolo <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/e387a813-2c0e-4a65-98e4-3488c9059a94" /> rappresenta i Punti ferita, cioè il numero di danni che l’unità deve subire prima di morire
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/c40dc848-d98d-4572-86b8-ce7c93d3595c" /> Indica che l’unità può attaccare le unità che occupano le caselle adiacenti la casella occupata dalla miniatura;
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/64f5dd7e-a72f-4363-ad63-bdefe1dd4b19" /> Indica che l’unità non può attaccare le unità che occupano una delle caselle adiacenti la casella occupata dalla miniatura;
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/13881276-338a-4e89-bb4b-a8b960479972" /> rappresenta la gittata, cioè il numero massimo di caselle che l’unità può colpire con un gli attacchi; “1” è identificativo delle 6 caselle circostanti la posizione della miniatura attaccante.
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/75bf3469-7fed-4592-aa73-5455e9208f17" /> indica il numero di caselle in cui l’unità può spostarsi nel turno di movimento
+* `Rinascita` La presenza di una parola chiave indica che l’unità possiede un’abilità. Leggi il retro della carta o consulta il regolamento per una spiegazione più dettagliata
 
 Identifica il tipo di unità e può essere:
-<img width="125" height="124" alt="immagine" src="https://github.com/user-attachments/assets/ced28cbd-9903-4467-b1a2-de63b217a134" />
-Eroe
-
-<img width="125" height="124" alt="immagine" src="https://github.com/user-attachments/assets/e5612315-c23e-4fa9-b180-e8cb07b9d7e4" />
-Fanteria
-
-<img width="125" height="124" alt="immagine" src="https://github.com/user-attachments/assets/6645419a-57f5-4ccd-ae8f-a63b4046c754" />
-Mount
-
-<img width="125" height="124" alt="immagine" src="https://github.com/user-attachments/assets/d0f411ba-bbde-4e87-adcf-d00cf6475a7e" />
-Gigante
-
-<img width="125" height="124" alt="immagine" src="https://github.com/user-attachments/assets/6a0bcc5d-c512-4786-b9e1-2a8ddf8d21b1" />
-Speciale
+| Icona | Tipo |
+| ------------- | ------------- |
+| <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/ced28cbd-9903-4467-b1a2-de63b217a134" /> | Eroe |
+| <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/e5612315-c23e-4fa9-b180-e8cb07b9d7e4" /> | Fanteria |
+| <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/6645419a-57f5-4ccd-ae8f-a63b4046c754" /> | Mount |
+| <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/d0f411ba-bbde-4e87-adcf-d00cf6475a7e" /> | Gigante |
+| <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/6a0bcc5d-c512-4786-b9e1-2a8ddf8d21b1" /> | Speciale |
 
 ## TURNI
 I turni iniziano dal giocatore che ha effettuato il tiro più alto.
