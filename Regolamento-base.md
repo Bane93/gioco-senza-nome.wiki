@@ -21,39 +21,52 @@ Identifica il tipo di unità e può essere:
 
 ## TURNI
 I turni iniziano dal giocatore che ha effettuato il tiro più alto.
+
 Il turno si suddivide in 4 sotto-fasi:
 
-•	fase iniziale
-•	fase di movimento
-•	fase di attacco
-•	fase finale
-fase iniziale: Il giocatore di turno pesca una carta e riduce di 1 gli eventuali contatori presenti sulle proprie carte.
-Fase di movimento: In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle sue unità (fatto salvo l’effetto di altre carte che possono aumentare mo diminuire questo limite);
-non è possibile spostare unità al di fuori di questa fase, fatto salvo l’effetto delle carte.
-Fase di attacco: in questa fase il giocatore può dichiarare nell’ordine che preferisce:
--un attacco melee
--un attacco ranged
--un’azione speciale
+* fase iniziale
+* fase di movimento
+* fase di attacco
+* fase finale
+
+**fase iniziale** 
+Il giocatore di turno pesca una carta e riduce di 1 gli eventuali contatori presenti sulle proprie carte.
 
 
-attacco e difesa
-attacco
+**Fase di moviment:** 
+In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle sue unità (fatto salvo l’effetto di altre carte che possono aumentare mo diminuire questo limite);non è possibile spostare unità al di fuori di questa fase, fatto salvo l’effetto delle carte.
+
+**Fase di attacco** 
+in questa fase il giocatore può dichiarare nell’ordine che preferisce:
+* un attacco melee
+* un attacco ranged
+* un’azione speciale
+
+
+### attacco e difesa
+**attacco**
+
 Il giocatore di turno decide la pedina avversaria che intende attaccare ed il tipo di attacco che intende effettuare (Ranged o Melee); possono partecipare all’attacco tutte le pedine che hanno il tipo di attacco dichiarato e che soddisfano i requisiti di gittata.
 Per ogni pedina che partecipa all’attacco il giocatore prende il dado di attacco di quella pedina e lo inserisce nel pool di lancio; per ogni attacco possono essere presi i dadi da massimo tre pedine.
-In caso che una pedina lancia più dadi assicurarsi che i dadi di quella pedina non vengano confusi con altri
+
+In caso che una pedina lanci più dadi assicurarsi che i dadi di quella pedina non vengano confusi con altri
+
 Il risultato del dado più alto (o dei dadi più alti se una pedina lanciava 2+ Dadi)e quello sarà il risultato valido per il danno
 specificare che in caso di dadi doppi es 2d4 i dadii vanno considerati per coppie .
 
-difesa
+**difesa**
+
 il giocatore in difesa se ha una pedina confinante alleata ottiene un bonus +1 al dado di difesa.
 Il valore del danno di Difesa con gli eventuali modificatori è il valore di Difesa.
 
-risultato attacco
-Si sottrae il risultato del val Attacco al risultato val difesa.
-attacco è superiore; l’attacco è andato a buon fine e la pedina subisce i danni.
-il dado in difesa è  superiore; vince la difesa e il giocatore in dif pedina subisce i danni alla pedina scelta dall'avv.
+**risultato attacco**
 
-eccezione.
+Si sottrae il risultato del val Attacco al risultato val difesa.
+* attacco è superiore; l’attacco è andato a buon fine e la pedina subisce i danni.
+* il dado in difesa è  superiore; vince la difesa e il giocatore in dif pedina subisce i danni alla pedina scelta dall'avv.
+
+**eccezione**
+
 le ranged non danno il bonus in difesa.
 
 
