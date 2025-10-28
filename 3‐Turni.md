@@ -8,8 +8,10 @@ Il turno di ogni giocatore si suddivide in 4 sotto-fasi:
 * fase finale
 
 ## **fase iniziale** 
-Il giocatore di turno pesca una carta dal mazzo e riduce di 1 gli eventuali contatori presenti sulle proprie carte.
-
+Il giocatore di turno:
+* pesca una carta dal grimorio.
+* riduce di 1 gli eventuali contatori presenti sulle proprie carte.
+*riceve 1 token Moneta
 
 ## **Fase di movimento:** 
 In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle sue unità; non è possibile spostare unità al di fuori di questa fase.
