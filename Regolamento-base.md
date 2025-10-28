@@ -1,4 +1,4 @@
-# Esercito
+# Carte Esercito
 Le carte esercito costituiscono le tue truppe e il tuo eroe
 <img width="1004" height="721" alt="immagine" src="https://github.com/user-attachments/assets/87c5d312-8807-4c23-8aa3-fcd5a3ff26aa" />
 
@@ -37,48 +37,46 @@ Il giocatore di turno pesca una carta dal mazzo e riduce di 1 gli eventuali cont
 
 
 ## **Fase di movimento:** 
-In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle sue unità ;non è possibile spostare unità al di fuori di questa fase.
+In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle sue unità; non è possibile spostare unità al di fuori di questa fase.
 
-### ## caselle controllo
+### caselle controllo
 <img width="737" height="663" alt="Screenshotcascontr" src="https://github.com/user-attachments/assets/0c5d2107-9670-4961-834f-f7be1d78ba26" />
-Le pedine occupano una casella nel campo di battaglia, le unità nemiche ed amiche non possono usare tali caselle per compiere od effettuare movimenti,
-Le caselle che circondano la casella occupata da un'unità prendno il nome di caselle di controllo.
-se un unità nemica prova ad effettuare uno spostamento mentre si trova all'interno di una casella di controllo dà la possibilitò di un attacco di opportunità
+La casella occupata da un'unità non può essere utilizzata per compiere movimenti da altre unità, siano esse amiche o nemiche.
+Le caselle circostanti prendono il nome di "caselle di controllo" (colorate in rosso).
+Se un'unità si trova in una casella di controllo di un'unità nemica che effettua un attacco ravvicinato:
+-ed effettua un movimento verso un'altra casella 
+-tenta di effettuare un attacco a distanza
+in entrambi i casi dà la possibilità di effettuare unìattacco di opportunità
 
-###  att opportunità
-Le pedine coinvolte effettuano un tiro dei Dadi nelle stesse condizioni e modi nei quasli avrebbero effettuato un attacco normale. L'unica eccezione è che l'unità che effettua l'attacco non può subire danni.
+###  attacco di opportunità
+La pedina può effettuare un attacco Bonus che si svolge nella fase di movimento, si rimanda al paragrafo successivo per la spiegazione del combattimento.
+L'unica differenza è che l'attaccante in questo caso non può subire danni.
+N.b. una singola unità può effettuare un solo attacco di opportunità rivolto ad una sola unità per turno.
 
 ## **Fase di attacco** 
 in questa fase il giocatore può dichiarare nell’ordine che preferisce:
-* un attacco melee
-* un attacco ranged
+* un attacco ravvicinato
+* un attacco a distanza
 * un’azione speciale
 
-
-### attacco e difesa
 **attacco**
-
 Il giocatore di turno decide la pedina avversaria che intende attaccare ed il tipo di attacco che intende effettuare (Ranged o Melee); possono partecipare all’attacco tutte le pedine che hanno il tipo di attacco dichiarato e che soddisfano i requisiti di gittata.
-Per ogni pedina che partecipa all’attacco il giocatore prende il dado di attacco di quella pedina e lo inserisce nel pool di lancio; per ogni attacco possono essere presi i dadi da massimo tre pedine.
-
-In caso che una pedina lanci più dadi assicurarsi che i dadi di quella pedina non vengano confusi con altri
-
-Il risultato del dado più alto (o dei dadi più alti se una pedina lanciava 2+ Dadi)e quello sarà il risultato valido per il danno
-specificare che in caso di dadi doppi es 2d4 i dadii vanno considerati per coppie .
-
-
+Per ogni pedina che partecipa all’attacco il giocatore prende il dado di attacco di quella pedina e lo inserisce nel "pool di lancio"; per ogni attacco possono essere presi i dadi da massimo tre pedine differenti.
+Il risultato del dado più alto (o dei dadi più alti se una pedina lanciava 2+ Dadi) sommato con gli eventuali modificatori costituisce l'**attacco**.
 **difesa**
-
-il giocatore in difesa se ha una pedina confinante alleata ottiene un bonus +1 al dado di difesa.le ranged non danno il bonus in difesa.
-Il valore del danno di Difesa con gli eventuali modificatori è il valore di Difesa.
+Il giocatore in difesa lancia il dado rappresentato sulla carta e se ha, nelle proprie caselle di controllo un'unità alleata che effettua un attacco ravvicinato, ottiene un bonus di +1 alla difesa.
+Il valore del dado di Difesa sommato con gli eventuali modificatori è il valore di **Difesa**.
 
 ### **risultato attacco**
-Una volta che sono stati Tirati i Dadi, "DADO ATTACCO - DADO DIFESA = FERITE"
-SE:
-- è un numero positivo le ferite le subisce il difensore, se è 0 nessuno, se è negativo l'attaccante.
+Per vedere il risultato dell'attacco si dovranno controntare L'attacco e la difesa.
+Se l'attacco e la difesa sono uguali, nessuna delle due unità subisce dei danni.
+Se i due valori sono diversi, chi ha effettuato il valore più basso subisce Ferite pari alla differenza tra il valore più alto ed il più basso.
+Alle ferite andrà sottratto il valore armatura dell'unità che le sta subendo e la differenza andrà a diminuire i punti vita dell'unità.
+quando i punti vita raggiungono lo 0 la pedina muore e viene rimossa dal campo di battaglia.
+Nel caso che sia il giocatore in difesa a vincere lo scontro sarà lui a scegliere, tra le unità che hanno partecipato all'attacco, quella che subirà i danni  
 
-le ferite devono essere sottratte all'armatura di chi subisce i danni, e la differenza va a scalare i punti vita della pedina.
-se subisce più attacchi in un turno l'armatura non si ricarica
+Per le azioni speciali valgono le stesse regole degli attacchi ravvicinati/a distanza a seconda del tipo di azione speciale che si intende compiere.
+per maggiori dettagli leggere il retro della carta che spiegherà nel dettaglio gli effetti dell'azione speciale.
 
 
 ### fase finale
