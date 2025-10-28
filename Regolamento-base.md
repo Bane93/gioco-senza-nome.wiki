@@ -1,4 +1,4 @@
-## Esercito
+# Esercito
 Le carte esercito costituiscono le tue truppe e il tuo eroe
 <img width="1004" height="721" alt="immagine" src="https://github.com/user-attachments/assets/87c5d312-8807-4c23-8aa3-fcd5a3ff26aa" />
 
@@ -22,7 +22,7 @@ Identifica il tipo di unità e può essere:
 | <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/d0f411ba-bbde-4e87-adcf-d00cf6475a7e" /> | Gigante |
 | <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/6a0bcc5d-c512-4786-b9e1-2a8ddf8d21b1" /> | Speciale |
 
-## TURNI
+# TURNI
 I giocatori inizieranno il gioco tirando un D 20. Il giocatore che ha effettuato il tiro più alto inizierà per primo, a seguire il giocatore alla sua sinistra e cosi via  (senso orario).
 
 Il turno di ogni giocatore si suddivide in 4 sotto-fasi:
@@ -32,23 +32,23 @@ Il turno di ogni giocatore si suddivide in 4 sotto-fasi:
 * fase di attacco
 * fase finale
 
-**fase iniziale** 
+## **fase iniziale** 
 Il giocatore di turno pesca una carta dal mazzo e riduce di 1 gli eventuali contatori presenti sulle proprie carte.
 
 
-**Fase di movimento:** 
+## **Fase di movimento:** 
 In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle sue unità ;non è possibile spostare unità al di fuori di questa fase.
 
-## caselle controllo
+### ## caselle controllo
 <img width="737" height="663" alt="Screenshotcascontr" src="https://github.com/user-attachments/assets/0c5d2107-9670-4961-834f-f7be1d78ba26" />
 Le pedine occupano una casella nel campo di battaglia, le unità nemiche ed amiche non possono usare tali caselle per compiere od effettuare movimenti,
 Le caselle che circondano la casella occupata da un'unità prendno il nome di caselle di controllo.
 se un unità nemica prova ad effettuare uno spostamento mentre si trova all'interno di una casella di controllo dà la possibilitò di un attacco di opportunità
 
-## att opportunità
+###  att opportunità
 Le pedine coinvolte effettuano un tiro dei Dadi nelle stesse condizioni e modi nei quasli avrebbero effettuato un attacco normale. L'unica eccezione è che l'unità che effettua l'attacco non può subire danni.
 
-**Fase di attacco** 
+## **Fase di attacco** 
 in questa fase il giocatore può dichiarare nell’ordine che preferisce:
 * un attacco melee
 * un attacco ranged
@@ -72,7 +72,7 @@ specificare che in caso di dadi doppi es 2d4 i dadii vanno considerati per coppi
 il giocatore in difesa se ha una pedina confinante alleata ottiene un bonus +1 al dado di difesa.le ranged non danno il bonus in difesa.
 Il valore del danno di Difesa con gli eventuali modificatori è il valore di Difesa.
 
-**risultato attacco**
+### **risultato attacco**
 Una volta che sono stati Tirati i Dadi, "DADO ATTACCO - DADO DIFESA = FERITE"
 SE:
 - è un numero positivo le ferite le subisce il difensore, se è 0 nessuno, se è negativo l'attaccante.
@@ -80,7 +80,6 @@ SE:
 le ferite devono essere sottratte all'armatura di chi subisce i danni, e la differenza va a scalare i punti vita della pedina.
 se subisce più attacchi in un turno l'armatura non si ricarica
 
-# ciao
-## due
-### tre
+
+### fase finale
 
