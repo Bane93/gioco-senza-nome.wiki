@@ -1,9 +1,3 @@
-# Modalità
-Il gioco offre varie modalità adatte alle più disparate sessioni:
-* Schermaglia, la modalità più rapida
-* Campagna, se vogliamo mettere una storia e studiare una piccola campagna per più giocatori con scenari prefissati
-* Battaglia campale, battaglia libera con varietà di scenari random
-
 # Schermaglia
 La modalità più rapida ed adatta a sessioni veloci di poche ore
 
