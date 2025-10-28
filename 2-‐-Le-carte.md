@@ -54,13 +54,3 @@ se ad esempio il mana massimo di un giocatore è 3 ed il turno precedente ha spe
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/5daa0b38-9ba8-4d09-84e8-37fc2fb9de6b" /> Fede: La fede iniziale di ogni giocatore è 0, giocando alcune carte sarà possibile aumentare il valore di fede. Alcune carte richiedono un costo di fede per essere lanciato oppure, in base ai vari valori di fede dispiegano effetti differenti, la fede NON viene consumata dal costo delle carte.
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/a044a5fa-53c1-4c72-8f6f-ad405a35c053" /> Anime: Ogni volta che un'unità muore viene generato 1 Token Anima. I giocatori possono usare questi token per il costo delle carte.
 N.B. I token anima sono in comune tra i giocatori
-
-
-
-
-
-
-<img width="24" alt="immagine" src="https://github.com/user-attachments/assets/a044a5fa-53c1-4c72-8f6f-ad405a35c053" />
-
-
-
