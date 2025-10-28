@@ -7,6 +7,7 @@ Zombie Azteco è il nome dell’unità e permette di individuare la/e miniature 
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/f30ef5fb-466c-43d6-b452-2358660c5e7a" /> Indica il numero di Ferite che l'unità riesce ad assorbire ogni turno.
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/c40dc848-d98d-4572-86b8-ce7c93d3595c" /> Il simbolo dell'attacco ravvicinato, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/64f5dd7e-a72f-4363-ad63-bdefe1dd4b19" /> Il simbolo dell'attacco a distanza, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
+* <img width="24"  alt="immagine" src="https://github.com/user-attachments/assets/c6fe5631-dd30-4604-adf5-5fbde284fcdd" /> Il simbolo dell'attacco ibrido, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/13881276-338a-4e89-bb4b-a8b960479972" /> rappresenta la gittata, cioè il numero massimo di caselle che l’unità può colpire con un gli attacchi; “1” è identificativo delle 6 caselle circostanti la posizione della miniatura attaccante.
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/75bf3469-7fed-4592-aa73-5455e9208f17" /> indica il numero di caselle in cui l’unità può spostarsi nel turno di movimento
 * `Rinascita` La presenza di una parola chiave indica che l’unità possiede un’abilità. Leggi il retro della carta o consulta il regolamento per una spiegazione più dettagliata. consultare il retro della carta per maggiori dettagli
@@ -73,11 +74,14 @@ Se l'attacco e la difesa sono uguali, nessuna delle due unità subisce dei danni
 Se i due valori sono diversi, chi ha effettuato il valore più basso subisce Ferite pari alla differenza tra il valore più alto ed il più basso.
 Alle ferite andrà sottratto il valore armatura dell'unità che le sta subendo e la differenza andrà a diminuire i punti vita dell'unità.
 quando i punti vita raggiungono lo 0 la pedina muore e viene rimossa dal campo di battaglia.
-Nel caso che sia il giocatore in difesa a vincere lo scontro sarà lui a scegliere, tra le unità che hanno partecipato all'attacco, quella che subirà i danni  
+Nel caso che sia il giocatore in difesa a vincere lo scontro sarà lui a scegliere, tra le unità che hanno partecipato all'attacco, quella che subirà i danni.
+NOTA BENE:
+Le unità ibride possono partecipare a entrambi i tipi di attacco, sia ravvicinato che a distanza.
+Le unità ravvicinate che si difendono da un attacco a distanz, non possono arrecare danni se vincono lo scontro in difesa.
 
 Per le azioni speciali valgono le stesse regole degli attacchi ravvicinati/a distanza a seconda del tipo di azione speciale che si intende compiere.
 per maggiori dettagli leggere il retro della carta che spiegherà nel dettaglio gli effetti dell'azione speciale.
 
 
 ### fase finale
-
+In questa fase il giocatore può giocare carte dalla propria mano, poi dichiara la fine del suo turno ed inizierà il turno del giocatore alla sua sinistra.
