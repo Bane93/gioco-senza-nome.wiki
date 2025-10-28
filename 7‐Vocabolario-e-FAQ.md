@@ -16,3 +16,8 @@ D12 = indica 1 dado a 12 facce.
 **Mano** : Indica le carte che il giocatore ha pescato dal grimorio (o che ha generato in altro modo) e che non ha ancora usato
 
 **Cimitero** : Il luogo dove finiscono le carte che sono state giocate dalla propria mano.
+
+# FAQ
+
+Nr 1 Attacchi di opportunità
+fare esempi con disegni che spiegano nel dettaglio le caselle di controllo e gli attacchi di opportunità.
