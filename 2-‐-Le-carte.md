@@ -3,8 +3,9 @@ Le carte si dividono in due macro categorie:
 * le carte Grimorio
 
 # Carte Esercito
-Le carte esercito costituiscono le tue truppe ed il tuo eroe.
-Sono faccilmente distinguibili perchè hanno un design orizzontale, sul loro retro è presente un testo e sul davanti della carta hanno uno dei simboli di cui al punto xx.
+Le carte esercito costituiscono le truppe ed il tuo eroe.
+Sono faccilmente distinguibili perchè hanno un design orizzontale, sul loro retro è presente un testo e sul davanti della carta hanno uno dei simboli di cui al punto xx. 
+
 <img width="1004" height="721" alt="immagine" src="https://github.com/user-attachments/assets/87c5d312-8807-4c23-8aa3-fcd5a3ff26aa" />
 
 Zombie Azteco è il nome dell’unità e permette di individuare la/e miniature di riferimento;
@@ -17,10 +18,10 @@ L'unità avrà alternativamente uno dei seguenti 3 simboli:
 * <img width="24"  alt="immagine" src="https://github.com/user-attachments/assets/c6fe5631-dd30-4604-adf5-5fbde284fcdd" /> **Attacco ibrido** L'unità  può effettuare sia attacchi ravvicinati sia a distanza, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
 
 a seguire:
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/13881276-338a-4e89-bb4b-a8b960479972" /> **gittata**: indica il numero massimo di caselle che l’unità può colpire con un gli attacchi; “1” è identificativo delle 6 caselle circostanti la posizione della miniatura attaccante (vedere caselle di controllo per una maggiore esemplificazione).
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/75bf3469-7fed-4592-aa73-5455e9208f17" /> **movimento**: indica il numero massimo di caselle in cui l’unità può spostarsi durante il turno di movimento.
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/13881276-338a-4e89-bb4b-a8b960479972" /> **Gittata**: indica il numero massimo di caselle che l’unità può colpire con un gli attacchi; “1” è identificativo delle 6 caselle circostanti la posizione della miniatura attaccante (vedere caselle di controllo per una maggiore esemplificazione).
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/75bf3469-7fed-4592-aa73-5455e9208f17" /> **Movimento**: indica il numero massimo di caselle in cui l’unità può spostarsi durante il turno di movimento.
 * `Rinascita` **Abilità**: La presenza di una parola chiave indica che l’unità possiede un’abilità. Leggere il retro della carta o consultare il regolamento per una spiegazione dettagliata degli effetti.
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/3608603b-b4f6-4a6a-8334-7bb771accbc0" /> **azione speciale**: Indica che l'unità può effettuare un'azione speciale. Leggere il retro della carta o consultare il regolamento per una spiegazione dettagliata degli effetti.
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/3608603b-b4f6-4a6a-8334-7bb771accbc0" /> **Azione speciale**: Indica che l'unità può effettuare un'azione speciale. Leggere il retro della carta o consultare il regolamento per una spiegazione dettagliata degli effetti.
 
 
 Identifica il tipo di unità e può essere:
