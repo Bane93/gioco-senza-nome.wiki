@@ -1,7 +1,7 @@
 # Schermaglia
 La modalità più rapida ed adatta a sessioni veloci di poche ore
 
-## Preparazione
+### Preparazione
 I giocatori prendono possesso:
 * delle proprie pedine Esercito ed Eroe e delle loro relative carte.
 * del proprio grimorio.
@@ -11,4 +11,8 @@ Il giocatore che avrà effettuato il risultato più alto sarà il primo giocator
 Per prima cosa si procederà posizionando gli ostacoli, 1 per giocatore iniziando dal primo giocatore.
 Una volta terminati gli ostacoli si posizioneranno 3 pedine sul campo di battaglia per uno seguendo sempre l'ordine e continueranno fino ad esaurimento delle stesse.
 Ogni giocatore posizionerà le carte esercito ai bordi del tabellone e mischierà il proprio grimorio e pescherà 7 carte dallo stesso.
-Una volta che tutti i giocatori sono pronti inizierà il primo turno del primo giocatore
+Una volta che tutti i giocatori sono pronti inizierà il primo turno del primo giocatore.
+
+# Campagna
+
+# Battaglia campale
