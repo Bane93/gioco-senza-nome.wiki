@@ -8,6 +8,7 @@ Il gioco è adatto a 2+ Giocatori.
 I giocatori concorderanno la modalità di gioco (vedere paragrafo 6) e ciscun giocatore sarà chiamato a scegliere:
 * il proprio eroe (scelto nell'elenco disponibile al paragrafo 4)
 * la propria fazione (scelto nell'elenco disponibile al paragrafo 5)
+Si consiglia di leggere **prima** il regolamento e dopo di effettuarer le tre scelte 
 
 ## Modalità
 Il gioco offre varie modalità adatte alle più disparate sessioni:
