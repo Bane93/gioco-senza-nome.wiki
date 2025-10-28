@@ -28,4 +28,25 @@ Identifica il tipo di unità e può essere:
 | <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/6645419a-57f5-4ccd-ae8f-a63b4046c754" /> | Mount |
 | <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/d0f411ba-bbde-4e87-adcf-d00cf6475a7e" /> | Gigante |
 | <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/6a0bcc5d-c512-4786-b9e1-2a8ddf8d21b1" /> | Speciale |
+
 # Grimorio
+Il grimorio è composto dalle carte Fazione e dalle carte Eroe che devono essere mischiate insieme.
+Le carte che lo compongono sono riconoscibili grazie al loro Dorso *immagine del dorso*
+le carte del grimorio possono essere:
+* Istantanee
+* Continue
+
+### Magia Istantanea
+Le carte magia sono quelle carte che, una volta risolto il loro effetto, finiscono nel cimitero del giocatore che ha giocato la carta.
+
+### Magia Continua
+Le carte Permanente sono quelle che, una volta giocate, rimangono sul campo di battaglia e continuano a dispiegare il proprio effetto finchè non vengono rimosse
+
+## costo
+le carte per poter essere lanciate possono avere dei costi:
+* Moneta: All'inizio del turno il giocatore guadagna 1 Token moneta. Quando una carta indica un costo di monete il giocatore perde tanti token quanti sonop quelli indicati nelcosto.
+* Mana: Ogni giocatore avrà un mana massimo che sarà composto da: 1 (il valore iniziale da qualunque giocatore) + eventuali modificatori (poteri eroe e carte grimorio). All'inizio di ogni turno il giocatore ripristinerà il mana uguale al proprio valore di mana massimo.
+se ad esempio il mana massimo di un giocatore è 3 ed il turno precedente ha speso 2 mana, il mana tornerà a 3.
+* Fede: La fede iniziale di ogni giocatore è 0, giocando alcune carte sarà possibile aumentare il valore di fede. Alcune carte richiedono un costo di fede per essere lanciato oppure, in base ai vari valori di fede dispiegano effetti differenti, la fede NON viene consumata dal costo delle carte.
+* Anime: Ogni volta che un'unità muore viene generato 1 Token Anima. I giocatori possono usare questi token per il costo delle carte.
+N.B. I token anima sono in comune tra i giocatori
