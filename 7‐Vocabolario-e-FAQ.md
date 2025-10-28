@@ -13,6 +13,8 @@ D12 = indica 1 dado a 12 facce.
 
 > **Cimitero** : Il luogo dove finiscono le carte che sono state giocate dalla propria mano.
 
+> **C.D** : Abbreviazione per Cooldown, indicail numero di turni che devono trascorrere prima che l'unità possa nuovamente usare l'abilità speciale
+
 # FAQ
 > Nr 1 Come si calcola la distanza della gittata
 esempio in diagonale e orizzontale su come si calcolano le caselle
