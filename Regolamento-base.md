@@ -1,5 +1,10 @@
 # Regolamento Base
-I giocatori inizieranno tirando un D 20.
+I giocatori sceglieranno:
+* modalità di gioco (rimando varie modalità)
+* la propria fazione (pagina con le varie fazioni)
+* il proprio eroe (pagina con i vari eroi)
+
+effettuate le tre scelte i giocatori inizieranno tirando un D 20.
 Il giocatore che ha effettuato il tiro più alto inizierà per primo, a seguire il giocatore alla sua sinistra e cosi via (senso orario).
 
 ## Preparazione
