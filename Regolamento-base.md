@@ -4,6 +4,7 @@ Le carte esercito costituiscono le tue truppe e il tuo eroe
 
 Zombie Azteco è il nome dell’unità e permette di individuare la/e miniature di riferimento;
 * Il numero scritto all’interno del simbolo <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/e387a813-2c0e-4a65-98e4-3488c9059a94" /> rappresenta i Punti ferita, cioè il numero di danni che l’unità deve subire prima di morire
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/f30ef5fb-466c-43d6-b452-2358660c5e7a" /> Indica il numero di danni che l'unità deve ricevere per poter subire danni ai punti ferita
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/c40dc848-d98d-4572-86b8-ce7c93d3595c" /> Indica che l’unità può attaccare le unità che occupano le caselle adiacenti la casella occupata dalla miniatura;
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/64f5dd7e-a72f-4363-ad63-bdefe1dd4b19" /> Indica che l’unità non può attaccare le unità che occupano una delle caselle adiacenti la casella occupata dalla miniatura;
 * <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/13881276-338a-4e89-bb4b-a8b960479972" /> rappresenta la gittata, cioè il numero massimo di caselle che l’unità può colpire con un gli attacchi; “1” è identificativo delle 6 caselle circostanti la posizione della miniatura attaccante.
@@ -20,9 +21,9 @@ Identifica il tipo di unità e può essere:
 | <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/6a0bcc5d-c512-4786-b9e1-2a8ddf8d21b1" /> | Speciale |
 
 ## TURNI
-I turni iniziano dal giocatore che ha effettuato il tiro più alto.
+I giocatori inizieranno il gioco tirando un D 20. Il giocatore che ha effettuato il tiro più alto inizierà per primo, a seguire il giocatore alla sua sinistra e cosi via  (senso orario).
 
-Il turno si suddivide in 4 sotto-fasi:
+Il turno di ogni giocatore si suddivide in 4 sotto-fasi:
 
 * fase iniziale
 * fase di movimento
@@ -30,11 +31,11 @@ Il turno si suddivide in 4 sotto-fasi:
 * fase finale
 
 **fase iniziale** 
-Il giocatore di turno pesca una carta e riduce di 1 gli eventuali contatori presenti sulle proprie carte.
+Il giocatore di turno pesca una carta dal mazzo e riduce di 1 gli eventuali contatori presenti sulle proprie carte.
 
 
-**Fase di moviment:** 
-In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle sue unità (fatto salvo l’effetto di altre carte che possono aumentare mo diminuire questo limite);non è possibile spostare unità al di fuori di questa fase, fatto salvo l’effetto delle carte.
+**Fase di movimento:** 
+In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle sue unità ;non è possibile spostare unità al di fuori di questa fase.
 
 **Fase di attacco** 
 in questa fase il giocatore può dichiarare nell’ordine che preferisce:
@@ -69,7 +70,11 @@ Si sottrae il risultato del val Attacco al risultato val difesa.
 
 le ranged non danno il bonus in difesa.
 
+## caselle controllo
+<img width="737" height="663" alt="Screenshotcascontr" src="https://github.com/user-attachments/assets/0c5d2107-9670-4961-834f-f7be1d78ba26" />
+Le pedine occupano una casella nel campo di battaglia, le unità nemiche ed amiche non possono usare tali caselle per compiere od effettuare movimenti,
+Le caselle che circondano la casella occupata da un'unità prendno il nome di caselle di controllo.
+se un unità nemica prova ad effettuare uno spostamento mentre si trova all'interno di una casella di controllo dà la possibilitò di un attacco di opportunità
 
 ## att opportunità
-
-## caselle controllo
+Le pedine coinvolte effettuano un tiro dei Dadi nelle stesse condizioni e modi nei quasli avrebbero effettuato un attacco normale. L'unica eccezione è che l'unità che effettua l'attacco non può subire danni.
