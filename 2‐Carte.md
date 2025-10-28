@@ -1,7 +1,10 @@
-# Esercito
+Le carte si dividono in due macro categorie:
+* Le carte Esercito
+* le carte Grimorio
 
 # Carte Esercito
-Le carte esercito costituiscono le tue truppe e il tuo eroe
+Le carte esercito costituiscono le tue truppe ed il tuo eroe.
+Sono faccilmente distinguibili perchè hanno un design orizzontale, sul loro retro è presente un testo e sul davanti della carta hanno uno dei simboli di cui al punto xx.
 <img width="1004" height="721" alt="immagine" src="https://github.com/user-attachments/assets/87c5d312-8807-4c23-8aa3-fcd5a3ff26aa" />
 
 Zombie Azteco è il nome dell’unità e permette di individuare la/e miniature di riferimento;
@@ -36,10 +39,10 @@ le carte del grimorio possono essere:
 * Istantanee
 * Continue
 
-### Magia Istantanea
+## Magia Istantanea
 Le carte magia sono quelle carte che, una volta risolto il loro effetto, finiscono nel cimitero del giocatore che ha giocato la carta.
 
-### Magia Continua
+## Magia Continua
 Le carte Permanente sono quelle che, una volta giocate, rimangono sul campo di battaglia e continuano a dispiegare il proprio effetto finchè non vengono rimosse
 
 ## costo
