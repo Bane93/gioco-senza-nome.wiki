@@ -62,7 +62,6 @@ per maggiori dettagli leggere il retro della carta che spiegherà nel dettaglio 
 ### Azione speciale
 Alcune unità possono effettuare azioni speciali, Per quanto compatibili si applicano le stesse regole degli attacchi ravvicinati o a distanza.
 
-
 ## fase finale
 In questa fase il giocatore può giocare carte dalla propria mano, poi dichiara la fine del suo turno ed inizierà il turno del giocatore alla sua sinistra.
 
