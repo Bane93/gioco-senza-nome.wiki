@@ -1,17 +1,30 @@
+# Regolamento Base
+I giocatori inizieranno tirando un D 20.
+Il giocatore che ha effettuato il tiro più alto inizierà per primo, a seguire il giocatore alla sua sinistra e cosi via (senso orario).
+
+## Preparazione
+I giocatori posizioneranno il campo di battaglia sul Tavolo e procederanno a posizionare gli ostacoli 1 per giocatore iniziando dal primo giocatore.
+Una volta terminati gli ostacoli posizioneranno 3 pedine sul campo di battaglia per uno seguendo sempre l'ordine e continueranno fino ad esaurimento delle stesse.
+Ogni giocatore prenderà possesso del proprio grimorio e delle proprie carte esercito.
+
 # Carte Esercito
 Le carte esercito costituiscono le tue truppe e il tuo eroe
 <img width="1004" height="721" alt="immagine" src="https://github.com/user-attachments/assets/87c5d312-8807-4c23-8aa3-fcd5a3ff26aa" />
 
 Zombie Azteco è il nome dell’unità e permette di individuare la/e miniature di riferimento;
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/e387a813-2c0e-4a65-98e4-3488c9059a94" /> Il numero scritto all’interno del simbolo rappresenta i "Punti vita", cioè il numero di Ferite che l’unità deve subire prima di morire
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/f30ef5fb-466c-43d6-b452-2358660c5e7a" /> Indica il numero di Ferite che l'unità riesce ad assorbire ogni turno.
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/c40dc848-d98d-4572-86b8-ce7c93d3595c" /> Il simbolo dell'attacco ravvicinato, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/64f5dd7e-a72f-4363-ad63-bdefe1dd4b19" /> Il simbolo dell'attacco a distanza, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
-* <img width="24"  alt="immagine" src="https://github.com/user-attachments/assets/c6fe5631-dd30-4604-adf5-5fbde284fcdd" /> Il simbolo dell'attacco ibrido, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/13881276-338a-4e89-bb4b-a8b960479972" /> rappresenta la gittata, cioè il numero massimo di caselle che l’unità può colpire con un gli attacchi; “1” è identificativo delle 6 caselle circostanti la posizione della miniatura attaccante.
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/75bf3469-7fed-4592-aa73-5455e9208f17" /> indica il numero di caselle in cui l’unità può spostarsi nel turno di movimento
-* `Rinascita` La presenza di una parola chiave indica che l’unità possiede un’abilità. Leggi il retro della carta o consulta il regolamento per una spiegazione più dettagliata. consultare il retro della carta per maggiori dettagli
-* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/3608603b-b4f6-4a6a-8334-7bb771accbc0" /> Indica che l'unità può effettuare un'azione speciale. consultare il retro della carta per maggiori dettagli
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/e387a813-2c0e-4a65-98e4-3488c9059a94" /> **Punti vita**: Il numero all’interno del simbolo indica il numero di **Ferite** che l’unità può subire senza morire.
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/f30ef5fb-466c-43d6-b452-2358660c5e7a" /> **Armatura**: Indica il numero di **Ferite** che l'unità può assorbire ogni turno.
+
+L'unità avrà alternativamente uno dei seguenti 3 simboli:
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/c40dc848-d98d-4572-86b8-ce7c93d3595c" /> **Attacco ravvicinato**: L'unità  effettua un attacco ravvicinato, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/64f5dd7e-a72f-4363-ad63-bdefe1dd4b19" /> **Attacco a distanza** L'unità  effettua un attacco a distanza, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
+* <img width="24"  alt="immagine" src="https://github.com/user-attachments/assets/c6fe5631-dd30-4604-adf5-5fbde284fcdd" /> **Attacco ibrido** L'unità  può effettuare sia attacchi ravvicinati sia a distanza, il numero indica il dado che l'unità lancia nelle fasi di attacco-difesa.
+
+a seguire:
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/13881276-338a-4e89-bb4b-a8b960479972" /> **gittata**: indica il numero massimo di caselle che l’unità può colpire con un gli attacchi; “1” è identificativo delle 6 caselle circostanti la posizione della miniatura attaccante (vedere caselle di controllo per una maggiore esemplificazione).
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/75bf3469-7fed-4592-aa73-5455e9208f17" /> **movimento**: indica il numero massimo di caselle in cui l’unità può spostarsi durante il turno di movimento.
+* `Rinascita` **Abilità**: La presenza di una parola chiave indica che l’unità possiede un’abilità. Leggere il retro della carta o consultare il regolamento per una spiegazione dettagliata degli effetti.
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/3608603b-b4f6-4a6a-8334-7bb771accbc0" /> **azione speciale**: Indica che l'unità può effettuare un'azione speciale. Leggere il retro della carta o consultare il regolamento per una spiegazione dettagliata degli effetti.
 
 
 Identifica il tipo di unità e può essere:
@@ -24,7 +37,6 @@ Identifica il tipo di unità e può essere:
 | <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/6a0bcc5d-c512-4786-b9e1-2a8ddf8d21b1" /> | Speciale |
 
 # TURNI
-I giocatori inizieranno il gioco tirando un D 20. Il giocatore che ha effettuato il tiro più alto inizierà per primo, a seguire il giocatore alla sua sinistra e cosi via  (senso orario).
 
 Il turno di ogni giocatore si suddivide in 4 sotto-fasi:
 
@@ -83,5 +95,5 @@ Per le azioni speciali valgono le stesse regole degli attacchi ravvicinati/a dis
 per maggiori dettagli leggere il retro della carta che spiegherà nel dettaglio gli effetti dell'azione speciale.
 
 
-### fase finale
+## fase finale
 In questa fase il giocatore può giocare carte dalla propria mano, poi dichiara la fine del suo turno ed inizierà il turno del giocatore alla sua sinistra.
