@@ -80,3 +80,7 @@ SE:
 le ferite devono essere sottratte all'armatura di chi subisce i danni, e la differenza va a scalare i punti vita della pedina.
 se subisce più attacchi in un turno l'armatura non si ricarica
 
+# ciao
+## due
+### tre
+
