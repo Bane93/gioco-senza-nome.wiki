@@ -4,6 +4,8 @@ Lo scopo del gioco è molto semplice, il tuo esercito è carne da macello che se
 Se un giocatore perde il proprio eroe, viene eliminato dalla partita ed il suo restante esercito si darà alla fuga.
 
 # Vocabolario
+Un'elenco di termini base che è importante imparare perchè verranno usati spesso nelle carte
+
 **X D Y** : **D** è l'abbreviazione di **dado**;
 
 **X** indica il numero di dadi (quando il numero non è presente è sottointeso 1);
@@ -14,9 +16,9 @@ es. 3D4 = indica 3 dadi a 4 facce.
 
 D12 = indica 1 dado a 12 facce.
 
-Grimorio: Indica il mazzo di carte che ogni giocatore deve avere, le carte del grimorio sono riconoscibili dal loro retro *inserire immagine del retro*
+**Grimorio** : Indica il mazzo di carte che ogni giocatore deve avere, le carte del grimorio sono riconoscibili dal loro retro *inserire immagine del retro*
 
-Mano: Indica le carte che il giocatore ha pescato dal grimorio (o che ha generato in altro modo) e che non ha ancora usato
+**Mano** : Indica le carte che il giocatore ha pescato dal grimorio (o che ha generato in altro modo) e che non ha ancora usato
 
-Cimitero: Il luogo dove finiscono le carte che sono state giocate dalla propria mano.
+**Cimitero** : Il luogo dove finiscono le carte che sono state giocate dalla propria mano.
 
