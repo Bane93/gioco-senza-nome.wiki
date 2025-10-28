@@ -5,20 +5,25 @@ Se un giocatore perde il proprio eroe, viene eliminato dalla partita ed il suo r
 Il gioco è adatto a 2+ Giocatori.
 
 # Regolamento Base
-I giocatori concorderanno sulla modalità di gioco (rimando varie modalità) e ciscun giocatore sarà chiamato a scegliere:
-* il proprio eroe (pagina con i vari eroi)
-* la propria fazione (pagina con le varie fazioni)
-
-## Eroe
-L'eroe è la pedina più importante di tutto il gioco, quando il proprio Eroe muore il giocatore viene eliminato dalla partita (nelle partite 3+) ed il suo esercito si darà in una fuga scomposta (le sue pedine verranno rimosse dal gioco) o il giocatore ha perso nel caso di 2 giocatori.
-L'eroe è distinguibile per il simbolo **simbolo eroe** ed è ciò che lo differenzia dalle altre unità.
-
-## Fazione
-I giocatori saranno chiamati a scegliere Una fazione principale da questo **elenco**
+I giocatori concorderanno la modalità di gioco (vedere paragrafo 6) e ciscun giocatore sarà chiamato a scegliere:
+* il proprio eroe (scelto nell'elenco disponibile al paragrafo 4)
+* la propria fazione (scelto nell'elenco disponibile al paragrafo 5)
 
 ## Modalità
 Il gioco offre varie modalità adatte alle più disparate sessioni:
 * Schermaglia, la modalità più rapida
-* Campagna, se vogliamo mettere una storia e studiare una piccola campagna per più giocatori con scenari prefissati
+* Campagna, **se vogliamo mettere una storia e studiare una piccola campagna per più giocatori con scenari prefissati**
 * Battaglia campale, battaglia libera con varietà di scenari random, e varie modalità (pvp, co-op, sopravvivenza, fuga, ecc.)
+
+## Eroe
+L'eroe è la pedina più importante di tutto il gioco, ogni giocatore può averne solamente uno.
+Quando un giocatore perde il proprio eroe viene eliminato dalla partita ed il suo esercito restante si darà alla fuga e verrà rimosso dal gioco.
+Per l'elenco degli eroi disponibili consultare @
+
+## Fazione
+I giocatori saranno chiamati a scegliere Una fazione principale da questo **elenco**. 
+Ogni fazione avrà una determinata strategia e carte del grimorio che sinergizzeranno con essa.
+
+
+
 
