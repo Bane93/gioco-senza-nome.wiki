@@ -16,5 +16,6 @@ D12 = indica 1 dado a 12 facce.
 # FAQ
 > Nr 1 Come si calcola la distanza della gittata
 esempio in diagonale e orizzontale su come si calcolano le caselle
+
 > Nr 2 Attacchi di opportunità
 fare esempi con disegni che spiegano nel dettaglio le caselle di controllo e gli attacchi di opportunità.
