@@ -4,14 +4,6 @@ I giocatori sceglieranno:
 * la propria fazione (pagina con le varie fazioni)
 * il proprio eroe (pagina con i vari eroi)
 
-effettuate le tre scelte i giocatori inizieranno tirando un D 20.
-Il giocatore che ha effettuato il tiro più alto inizierà per primo, a seguire il giocatore alla sua sinistra e cosi via (senso orario).
-
-## Preparazione
-I giocatori posizioneranno il campo di battaglia sul Tavolo e procederanno a posizionare gli ostacoli 1 per giocatore iniziando dal primo giocatore.
-Una volta terminati gli ostacoli posizioneranno 3 pedine sul campo di battaglia per uno seguendo sempre l'ordine e continueranno fino ad esaurimento delle stesse.
-Ogni giocatore prenderà possesso del proprio grimorio e delle proprie carte esercito.
-
 # Carte Esercito
 Le carte esercito costituiscono le tue truppe e il tuo eroe
 <img width="1004" height="721" alt="immagine" src="https://github.com/user-attachments/assets/87c5d312-8807-4c23-8aa3-fcd5a3ff26aa" />
