@@ -53,10 +53,14 @@ quando i punti vita raggiungono lo 0 la pedina muore e viene rimossa dal campo d
 Nel caso che sia il giocatore in difesa a vincere lo scontro sarà lui a scegliere, tra le unità che hanno partecipato all'attacco, quella che subirà i danni.
 NOTA BENE:
 Le unità ibride possono partecipare a entrambi i tipi di attacco, sia ravvicinato che a distanza.
-Le unità ravvicinate che si difendono da un attacco a distanz, non possono arrecare danni se vincono lo scontro in difesa.
+
+Le unità ravvicinate che si difendono da un attacco a distanz, non possono arrecare danni se vincono lo scontro in difesa (bisogna comunque rispettare le regole sulla gittata)
 
 Per le azioni speciali valgono le stesse regole degli attacchi ravvicinati/a distanza a seconda del tipo di azione speciale che si intende compiere.
 per maggiori dettagli leggere il retro della carta che spiegherà nel dettaglio gli effetti dell'azione speciale.
+
+### Azione speciale
+Alcune unità possono effettuare azioni speciali, Per quanto compatibili si applicano le stesse regole degli attacchi ravvicinati o a distanza.
 
 
 ## fase finale
