@@ -14,6 +14,7 @@ L'eroe è l'incarnazione sul campo di battaglia del giocatore
 
 ## Fazione
 
+
 ## Modalità
 
 
