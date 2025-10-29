@@ -1,4 +1,4 @@
-# Schermaglia
+# Il campo di battaglia
 La modalità più rapida ed adatta a sessioni veloci di poche ore
 
 ### Preparazione
