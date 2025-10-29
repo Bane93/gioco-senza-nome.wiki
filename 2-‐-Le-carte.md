@@ -35,8 +35,8 @@ Identifica il tipo di unità e può essere:
 Le unità hanno acnhe le TRIBù
 
 # Grimorio
-Il grimorio è composto dalle carte Fazione e dalle carte Eroe che devono essere mischiate insieme.
-Le carte che lo compongono sono riconoscibili grazie al loro Dorso *immagine del dorso*
+A seconda dell'eroe e della fazione scelta 
+
 le carte del grimorio possono essere:
 * Istantanee
 * Continue
@@ -45,4 +45,4 @@ le carte del grimorio possono essere:
 Le carte magia sono quelle carte che, una volta risolto il loro effetto, finiscono nel cimitero del giocatore che ha giocato la carta.
 
 ## Magia Continua
-Le carte Permanente sono quelle che, una volta giocate, rimangono sul campo di battaglia e continuano a dispiegare il proprio effetto finchè non vengono rimosse
+Le carte Permanente sono quelle che, una volta giocate, rimangono sul campo di battaglia e continuano a dispiegare il proprio effetto finchè non vengono rimosse dall'effetto di un'altra carta.
