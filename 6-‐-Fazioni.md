@@ -10,6 +10,12 @@ Carta Unità + Carta Divinità+ Carta Eroe= Grimorio
 
 > C Divinità 18
 
+FAZIONI WW2, NAZISTI VS AMERICANI.
+
+MAX 20 UNITà PER LO SCIAME.
+
+2 FAZIONI WORKSHOP PIù QUOTATE
+
 
 
 
