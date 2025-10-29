@@ -20,7 +20,6 @@ In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle
 in questa fase il giocatore può dichiarare nell’ordine che preferisce:
 * un attacco ravvicinato
 * un attacco a distanza
-* un’azione speciale
 
 **attacco**
 Il giocatore di turno decide la pedina avversaria che intende attaccare ed il tipo di attacco che intende effettuare (Ranged o Melee); possono partecipare all’attacco tutte le pedine che hanno il tipo di attacco dichiarato e che soddisfano i requisiti di gittata.
@@ -44,9 +43,6 @@ Le unità ravvicinate che si difendono da un attacco a distanz, non possono arre
 
 Per le azioni speciali valgono le stesse regole degli attacchi ravvicinati/a distanza a seconda del tipo di azione speciale che si intende compiere.
 per maggiori dettagli leggere il retro della carta che spiegherà nel dettaglio gli effetti dell'azione speciale.
-
-### Azione speciale
-Alcune unità possono effettuare azioni speciali, Per quanto compatibili si applicano le stesse regole degli attacchi ravvicinati o a distanza.
 
 ## fase finale
 In questa fase il giocatore può giocare carte dalla propria mano, poi dichiara la fine del suo turno ed inizierà il turno del giocatore alla sua sinistra.
