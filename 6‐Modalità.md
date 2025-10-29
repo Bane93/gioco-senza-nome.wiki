@@ -13,6 +13,8 @@ Una volta terminati gli ostacoli si posizioneranno 3 pedine sul campo di battagl
 Ogni giocatore posizionerà le carte esercito ai bordi del tabellone e mischierà il proprio grimorio e pescherà 7 carte dallo stesso.
 Una volta che tutti i giocatori sono pronti inizierà il primo turno del primo giocatore.
 
+# Schermaglia grossa con 2+ eroi e i loro mazzi mischiati
+
 # Campagna
 Se vogliamo creare una piccola storia con missioni e scenari prescelti che variano in base all'andamento degli scontri. Potrebbe essere Abbastanza figa come idea, Stile LIBROGAME se li hai mai fatti.
 
