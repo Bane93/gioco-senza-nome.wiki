@@ -5,7 +5,7 @@ Se un giocatore perde il proprio eroe, viene eliminato dalla partita ed il suo r
 Il gioco è adatto a 2+ Giocatori.
 
 # Regolamento Base
-I giocatori concorderanno la modalità di gioco (vedere paragrafo 6) e ciscun giocatore sarà chiamato a scegliere:
+Caiscun giocatore sarà chiamato a scegliere:
 * il proprio eroe (scelto nell'elenco disponibile al paragrafo 4)
 * la propria fazione (scelto nell'elenco disponibile al paragrafo 5)
 
