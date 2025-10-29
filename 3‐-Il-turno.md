@@ -16,20 +16,6 @@ Il giocatore di turno:
 ## **Fase di movimento:** 
 In questa fase il giocatore di turno può spostare fino ad un massimo di 5 delle sue unità; non è possibile spostare unità al di fuori di questa fase.
 
-### caselle controllo
-<img width="737" height="663" alt="Screenshotcascontr" src="https://github.com/user-attachments/assets/0c5d2107-9670-4961-834f-f7be1d78ba26" />
-La casella occupata da un'unità non può essere utilizzata per compiere movimenti da altre unità, siano esse amiche o nemiche.
-Le caselle circostanti prendono il nome di "caselle di controllo" (colorate in rosso).
-Se un'unità si trova in una casella di controllo di un'unità nemica che effettua un attacco ravvicinato:
--ed effettua un movimento verso un'altra casella 
--tenta di effettuare un attacco a distanza
-in entrambi i casi dà la possibilità di effettuare unìattacco di opportunità
-
-###  attacco di opportunità
-La pedina può effettuare un attacco Bonus che si svolge nella fase di movimento, si rimanda al paragrafo successivo per la spiegazione del combattimento.
-L'unica differenza è che l'attaccante in questo caso non può subire danni.
-N.b. una singola unità può effettuare un solo attacco di opportunità rivolto ad una sola unità per turno.
-
 ## **Fase di attacco** 
 in questa fase il giocatore può dichiarare nell’ordine che preferisce:
 * un attacco ravvicinato
