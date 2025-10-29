@@ -1,0 +1,8 @@
+## costo
+le carte per poter essere lanciate possono avere dei costi:
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/f7799c71-957e-470c-90ae-4fec75c3bb90" /> Moneta: All'inizio del turno il giocatore guadagna 1 Token moneta. Quando una carta indica un costo di monete il giocatore perde tanti token quanti sonop quelli indicati nelcosto.
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/da25c0bb-8aae-4137-b4f6-d7919bf27023" /> Mana: Ogni giocatore avrà un mana massimo che sarà composto da: 1 (il valore iniziale da qualunque giocatore) + eventuali modificatori (poteri eroe e carte grimorio). All'inizio di ogni turno il giocatore ripristinerà il mana uguale al proprio valore di mana massimo.
+se ad esempio il mana massimo di un giocatore è 3 ed il turno precedente ha speso 2 mana, il mana tornerà a 3.
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/5daa0b38-9ba8-4d09-84e8-37fc2fb9de6b" /> Fede: La fede iniziale di ogni giocatore è 0, giocando alcune carte sarà possibile aumentare il valore di fede. Alcune carte richiedono un costo di fede per essere lanciato oppure, in base ai vari valori di fede dispiegano effetti differenti, la fede NON viene consumata dal costo delle carte.
+* <img width="24" alt="immagine" src="https://github.com/user-attachments/assets/a044a5fa-53c1-4c72-8f6f-ad405a35c053" /> Anime: Ogni volta che un'unità muore viene generato 1 Token Anima. I giocatori possono usare questi token per il costo delle carte.
+N.B. I token anima sono in comune tra i giocatori
