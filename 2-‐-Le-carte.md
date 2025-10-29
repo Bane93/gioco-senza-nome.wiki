@@ -1,6 +1,6 @@
 Le carte si dividono in due macro categorie:
-* Le carte Esercito
-* le carte Grimorio
+* Le carte "Esercito"
+* le carte "Potere"
 
 # Carte Esercito
 Le carte esercito costituiscono le truppe ed il tuo eroe.
@@ -33,4 +33,26 @@ Identifica il tipo di unità e può essere:
 | <img width="48" alt="immagine" src="https://github.com/user-attachments/assets/6a0bcc5d-c512-4786-b9e1-2a8ddf8d21b1" /> | Speciale |
 
 Le unità hanno acnhe le TRIBù
+
+# Carte Potere
+Ogni giocatore avrà a disposizione, per ogni singola battaglia 5 carte potere in grado di cambiare le sorti della battaglia.
+Queste carte saranno influenzate in base all'Eroe, alla fazione e alle truppe scelte dal giocatore.
+
+le carte Potere possono essere:
+* Istantanee
+* Continue
+
+## Magia Istantanea
+Le carte magia sono quelle carte che, una volta risolto il loro effetto, finiscono nel cimitero del giocatore che ha giocato la carta.
+
+## Magia Continua
+Le carte Permanente sono quelle che, una volta giocate, rimangono sul campo di battaglia e continuano a dispiegare il proprio effetto finchè non vengono rimosse dall'effetto di un'altra carta.
+
+Per la scelta delle carte ogni giocatore dovrà posizionare in un ordine casuale le carte coperte che trovi *LINK* e lanciare un Dado a 6 facce e prendere la carta corrispondente al numero uscito dal dado.
+Dovrà ripetere la scvelta per:
+* eroe
+* fazione
+* 2x esercito
+
+
 
