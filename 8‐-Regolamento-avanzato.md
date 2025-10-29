@@ -1,4 +1,4 @@
-# Schermaglia grossa con 2+ eroi e i loro mazzi mischiati
+# Schermaglia grossa con 2+ eroi e i loro mazzi mischiati (Grimorio)
 
 # Campagna
 Se vogliamo creare una piccola storia con missioni e scenari prescelti che variano in base all'andamento degli scontri. Potrebbe essere Abbastanza figa come idea, Stile LIBROGAME se li hai mai fatti.
@@ -17,12 +17,3 @@ Il level up consiste in nuova carta eroe (con migliori statistiche) e carte nel 
 # Grimorio
 A seconda dell'eroe e della fazione scelta 
 
-le carte del grimorio possono essere:
-* Istantanee
-* Continue
-
-## Magia Istantanea
-Le carte magia sono quelle carte che, una volta risolto il loro effetto, finiscono nel cimitero del giocatore che ha giocato la carta.
-
-## Magia Continua
-Le carte Permanente sono quelle che, una volta giocate, rimangono sul campo di battaglia e continuano a dispiegare il proprio effetto finchè non vengono rimosse dall'effetto di un'altra carta.
