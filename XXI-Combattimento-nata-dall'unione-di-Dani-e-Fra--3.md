@@ -1,5 +1,5 @@
 ## Movimenti
-Tutte le unità possono muoversi nella fase di movimento a patto che rispettino il loro raggio massimo di movimento. 
+5 unità possono muoversi nella fase di movimento a patto che rispettino il loro raggio massimo di movimento. 
 
 ## Combattimenti
 * Ogni unità può effettuare un attacco da tiro o un combattimento da mischia, non entrambi nello stesso turno.
