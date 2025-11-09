@@ -1,6 +1,7 @@
 ## Movimenti
 il movimento dipende dalla modalità:
 base : fino a 5 unità diverse possono muoversi nella fase di movimento.
+
 aumenterei il movimento in base a quanti pacchetti unità/espansioni sono presenti per ogni esercito.
 
 ## Combattimenti
@@ -16,7 +17,7 @@ se l'unità attaccata prende il bonus del +1 alla difesa, l'attaccante non può 
 
 ### Tiro 
 * Per poter tirare ad un'unità nemica deve esserci una linea di vista non ostruita.
-
+* Per ogni unità amica nella linea di tiro Gittata -1
 esempio
  
 <img width="313" height="184" alt="Screenshot 2025-11-09 at 21-08-54 84507362-hexagon-grid-cells-vector-seamless-pattern jpg (immagine JPEG 1300 × 1300 pixel) - Riscalata (56%) - Copia" src="https://github.com/user-attachments/assets/3257ebda-4de5-4cf6-b404-4695f1a72d09" />
