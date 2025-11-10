@@ -1,8 +1,22 @@
+## Distribuzione
+Dividerei le uscite in 
+* Pacchetto base: +- 10 unità ed un 1 Eroe
+* Espansione: 1-4 unità che si aggiungono in base alla forza/dimensioni della miniatrura.
+
+esempi Base:
+* Soldati tedesci base: 5 mitraglieri, 4 fucilieri, 1 mg ed EROE ufficiale tedesco.
+* Soldati americani: 3 mitraglieri, 5 fucilieri, 1 cecchino ed EROE ufficiale americano
+Espansione:
+* 3 truppe lanciafiamme
+* 1 carro-armato
+* 2 caccia (aerei)
+* 1 artiglieria fissa ed 1 truppa bazooka
+
 ## Movimenti
 il movimento dipende dalla modalità:
-base : fino a 5 unità diverse possono muoversi nella fase di movimento.
-
-aumenterei il movimento in base a quanti pacchetti unità/espansioni sono presenti per ogni esercito.
+* 1 pacchetto base : fino a 5 unità diverse possono muoversi nella fase di movimento.
+* 1 pacchetto base + espansioni: 5 unità + 1 unità ogni 2 espansioni.
+* 2+ pacchetti base: L'esercito viene diviso in pacchetti base, a turno ogni giocatore può muovere 5 unità di quel pacchetto base
 
 ## Combattimenti
 * Ogni unità può effettuare un attacco da tiro o un combattimento da mischia, non entrambi nello stesso turno.
