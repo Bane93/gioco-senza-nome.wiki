@@ -1,7 +1,7 @@
 ## Distribuzione
 Dividerei le uscite in 
 * Pacchetto base: +- 10 unità ed un 1 Eroe
-* Espansione: 1-4 unità che si aggiungono in base alla forza/dimensioni della miniatrura.
+* Espansione: 1-5 unità che si aggiungono in base alla forza/dimensioni della miniatrura.
 
 esempi Base:
 * Soldati tedesci base: 5 mitraglieri, 4 fucilieri, 1 mg ed EROE ufficiale tedesco.
