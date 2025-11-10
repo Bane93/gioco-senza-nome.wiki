@@ -25,8 +25,8 @@ il movimento dipende dalla modalità:
 * 2+ pacchetti base: L'esercito viene diviso in pacchetti base, a turno ogni giocatore può muovere 5 unità di quel pacchetto base
 
 ## Combattimento
-* Durante il turno di attacco (Sia Ranged sia Melee) il Giocatore di turno dichiara tutte le unità che possono effettuare l'attacco e le unità bersaglio di ogni attacco.
-* Quando un unità dichiara un attacco contro un'altra unità, entrambe tirano i loro dadi, l'unità che farà il risultato più basso subirà i danni pari alla differenza dei risultati.
+* Durante il turno di attacco (Sia Ranged sia Melee) il Giocatore di turno dichiara tutte le unità che effettueranno l'attacco e le unità bersaglio di ogni attacco.
+* Dichiarati tutti gli attacchi, questi si risolvono: quando un unità attacca un'altra unità, entrambe tirano i loro dadi, l'unità che farà il risultato più basso subirà i danni pari alla differenza dei risultati.
 * Se più unità dichiarano un attacco contro la stessa unità, tutti i dadi di queste unità verranno lanciati contemporaneamente e verrà considerato solo il valore più alto.
 In questo modo possono essere aggiunti i dadi di massimo 3 unità; per ogni ulteriore unità che partecipa all'attacco al risultato del dado verrà aggiunto "+1" per ogni unità (vale solo per il melee).
 * Se l'unità in difesa ha almeno un unità alleata in una delle caselle adiacenti verso la quale non è stato dichiarato un attacco in questa fase, al dado del difensore verrà aggiunto +1
@@ -34,7 +34,17 @@ In questo modo possono essere aggiunti i dadi di massimo 3 unità; per ogni ulte
 ### Tiro 
 * Per poter tirare ad un'unità nemica deve esserci una linea di vista non ostruita.
 * Per ogni unità amica nella linea di tiro Gittata -1
+
+### Attacco di opportunità
+Se un unità a contatto con un'unità nemica cerca di:
+* effettuare un'attacco a distanza
+* di spostarsi verso un'altra casella
+queste azioni generano un'Attacco di opportunità per l'unità nemica che occupa quella casella.
 esempio
+
+# Risultato ATTACCO
+L'unità che ha tirato il dado più basso 
+
  
 <img width="313" height="184" alt="Screenshot 2025-11-09 at 21-08-54 84507362-hexagon-grid-cells-vector-seamless-pattern jpg (immagine JPEG 1300 × 1300 pixel) - Riscalata (56%) - Copia" src="https://github.com/user-attachments/assets/3257ebda-4de5-4cf6-b404-4695f1a72d09" />
 
