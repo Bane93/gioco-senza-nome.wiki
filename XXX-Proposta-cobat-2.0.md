@@ -39,11 +39,18 @@ In questo modo possono essere aggiunti i dadi di massimo 3 unità; per ogni ulte
 Se un unità a contatto con un'unità nemica cerca di:
 * effettuare un'attacco a distanza
 * di spostarsi verso un'altra casella
-queste azioni generano un'Attacco di opportunità per l'unità nemica che occupa quella casella.
+queste azioni generano un'Attacco di opportunità per l'unità nemica che occupa quella casella (negli attacchi di opportunità l'attaccante non può subire danni)
+
+
 esempio
 
 # Risultato ATTACCO
-L'unità che ha tirato il dado più basso 
+L'unità che ha tirato il dado più basso subisce danni pari alla differenza tra il valore del dado avversario - il valore del suo dado (sommando eventuali modificatori).
+
+A questo risultato andrà sottratto il valore dell'Armatura dell'unità.
+
+I danni in eccesso andranno a diminuire i Punti Vita della pedina; quando i pv raggiungono lo 0 la pedina muore e viene rimossa dal gioco
+
 
  
 <img width="313" height="184" alt="Screenshot 2025-11-09 at 21-08-54 84507362-hexagon-grid-cells-vector-seamless-pattern jpg (immagine JPEG 1300 × 1300 pixel) - Riscalata (56%) - Copia" src="https://github.com/user-attachments/assets/3257ebda-4de5-4cf6-b404-4695f1a72d09" />
