@@ -1,35 +1,41 @@
 # Distribuzione
-Dividerei le uscite in 
-* Pacchetto base: +- 10 unità ed un 1 Eroe
-* Espansione: 1-5 unità che si aggiungono in base alla forza/dimensioni della miniatrura.
 
-esempi Base:
+* Squadra: +- 10 unità di fanteria ed un 1 Eroe
+* Rinforzo: 1-5 unità di vario genere (es. cavalleria, veicolo, gigante ecc.)
+
+1 squadra + 2 rinforzi = *Plotone*
+
+esempi Squadra:
 * Soldati tedesci base: 5 mitraglieri, 4 fucilieri, 1 mg ed EROE ufficiale tedesco.
 * Soldati americani: 3 mitraglieri, 5 fucilieri, 1 cecchino ed EROE ufficiale americano
-Espansione:
+esempi Rinforzi:
 * 3 truppe lanciafiamme
 * 1 carro-armato
 * 2 caccia (aerei)
 * 1 artiglieria fissa ed 1 truppa bazooka
 
 # Combattimento
-il giocatore di turno:
-* dichiara tutti gli attacchi ranged
-* muove le truppe
-* dichiara tutti gli attacchi melee
+il giocatore di turno,  nel seguente ordine:
+* turno movimento
+* turno attacco a distanza
+* turno attacchi ravvicinati
 
 # Movimenti
-il movimento dipende dalla modalità:
+il movimento dipende dalla dimensione dell'esercito:
 * 1 pacchetto base : fino a 5 unità diverse possono muoversi nella fase di movimento.
-* 1 pacchetto base + espansioni: 5 unità + 1 unità ogni 2 espansioni.
-* 2+ pacchetti base: L'esercito viene diviso in pacchetti base, a turno ogni giocatore può muovere 5 unità di quel pacchetto base
+* 1 Plotone: fino a 7 unità diverse
+* 2+ Plotoni: Si alterna il turno del plotone, fino a 7 unità diverse di quel plotone
 
 ## Combattimento
-* Durante il turno di attacco (Sia Ranged sia Melee) il Giocatore di turno dichiara tutte le unità che effettueranno l'attacco e le unità bersaglio di ogni attacco.
-* Dichiarati tutti gli attacchi, questi si risolvono: quando un unità attacca un'altra unità, entrambe tirano i loro dadi, l'unità che farà il risultato più basso subirà i danni pari alla differenza dei risultati.
-* Se più unità dichiarano un attacco contro la stessa unità, tutti i dadi di queste unità verranno lanciati contemporaneamente e verrà considerato solo il valore più alto.
-In questo modo possono essere aggiunti i dadi di massimo 3 unità; per ogni ulteriore unità che partecipa all'attacco al risultato del dado verrà aggiunto "+1" per ogni unità (vale solo per il melee).
-* Se l'unità in difesa ha almeno un unità alleata in una delle caselle adiacenti verso la quale non è stato dichiarato un attacco in questa fase, al dado del difensore verrà aggiunto +1
+* Durante il turno di attacco, il giocatore attaccante sceglie l'unità che intende attaccare e tutte le unità che la attaccheranno (ogni unità attaccante deve rispettare i requisiti di gittata).
+
+Il giocatore lancerà i  Dadi di ogni unità attaccante fino ad un massimo di 3 dadi per singolo lancio; se il giocatore deve tirarne di più, li divide in gruppi di lanci.
+Per ogni lancio verrà considerato solo il risultato più alto.
+
+l'attacco si risolve  entrambe tirano i loro dadi, l'unità che farà il risultato più basso subirà i danni pari alla differenza dei risultati.
+
+* Se l'unità in difesa ha almeno un unità alleata in una delle caselle adiacenti, il giocatore in difesa lancerà il proprio dado e il dado di una delle unità adiacenti.
+* Contro un unità contro la quale è stato dichiarato un attacco ed è sopravvissuta, non può essere dichiarato un'altro attacco nella stessa sottofase
 
 esempio
 
@@ -44,14 +50,12 @@ ESEMPIO 2:
 Nessun bonus ai dadi
 
 ### Tiro 
+* Il giocatore contro cui è stato sparato non può uccidere/ferire il proprio attaccante
 * Per poter tirare ad un'unità nemica deve esserci una linea di vista non ostruita.
 * Per ogni unità amica nella linea di tiro Gittata -1
 
 ### Attacco di opportunità
-Se un unità a contatto con un'unità nemica cerca di:
-* effettuare un'attacco a distanza
-* di spostarsi verso un'altra casella
-queste azioni generano un'Attacco di opportunità per l'unità nemica che occupa quella casella (negli attacchi di opportunità l'attaccante non può subire danni)
+Se un unità a contatto con un'unità nemica cerca di di spostarsi verso un'altra casella genera un'Attacco di opportunità per l'unità nemica che occupa quella casella (negli attacchi di opportunità l'attaccante non può subire danni)
 
 
 
