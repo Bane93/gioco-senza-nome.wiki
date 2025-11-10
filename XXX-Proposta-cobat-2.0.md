@@ -63,6 +63,20 @@ A questo risultato andrà sottratto il valore dell'Armatura dell'unità.
 
 I danni in eccesso andranno a diminuire i Punti Vita della pedina; quando i pv raggiungono lo 0 la pedina muore e viene rimossa dal gioco
 
+# carte
+
+Si tirano i dadi per estrarre a sorte: 
+* 1 carta tra le 5 Carte eroe.
+* 2 carte tra le 15 carte Esercito
+* 1 carta Fissa reroll 
+* Si aggiunge 1 carta tra le 5 carte per Ogni Espansione.
+
+
+*Se si gioca con 2+ pacchetti base le carte vanno mischiate e si gioca con altre regole
+
+
+
+
 
  
 
