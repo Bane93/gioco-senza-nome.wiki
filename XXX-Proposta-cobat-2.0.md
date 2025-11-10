@@ -31,6 +31,8 @@ il movimento dipende dalla modalità:
 In questo modo possono essere aggiunti i dadi di massimo 3 unità; per ogni ulteriore unità che partecipa all'attacco al risultato del dado verrà aggiunto "+1" per ogni unità (vale solo per il melee).
 * Se l'unità in difesa ha almeno un unità alleata in una delle caselle adiacenti verso la quale non è stato dichiarato un attacco in questa fase, al dado del difensore verrà aggiunto +1
 
+<img width="313" height="184" alt="Screenshot 2025-11-09 at 21-08-54 84507362-hexagon-grid-cells-vector-seamless-pattern jpg (immagine JPEG 1300 × 1300 pixel) - Riscalata (56%) - Copia" src="https://github.com/user-attachments/assets/3257ebda-4de5-4cf6-b404-4695f1a72d09" />
+
 ### Tiro 
 * Per poter tirare ad un'unità nemica deve esserci una linea di vista non ostruita.
 * Per ogni unità amica nella linea di tiro Gittata -1
@@ -53,7 +55,7 @@ I danni in eccesso andranno a diminuire i Punti Vita della pedina; quando i pv r
 
 
  
-<img width="313" height="184" alt="Screenshot 2025-11-09 at 21-08-54 84507362-hexagon-grid-cells-vector-seamless-pattern jpg (immagine JPEG 1300 × 1300 pixel) - Riscalata (56%) - Copia" src="https://github.com/user-attachments/assets/3257ebda-4de5-4cf6-b404-4695f1a72d09" />
+
 
 ESEMPIO 1:
 1-2-3 attaccano A. l'attaccante tirerà i Dadi delle unità 1-2-3 e il difensasre tirerà il Dado di A sommando 1 al risultato.
