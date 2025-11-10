@@ -25,15 +25,11 @@ il movimento dipende dalla modalità:
 * 2+ pacchetti base: L'esercito viene diviso in pacchetti base, a turno ogni giocatore può muovere 5 unità di quel pacchetto base
 
 ## Combattimento
-* Ogni unità può effettuare un attacco da tiro o un combattimento da mischia, non entrambi nello stesso turno.
-* Se una unità è adiacente ad un nemico DEVE combattere in mischia, non può tirare.
-* Tutte le unità che possono effettuare un attacco  devono ATTACCARE (se rispettano i requisiti di gittata).
-* Per ogni unità bersaglio l'attaccante dichiara immediatamente tutte le unità attaccanti.
-* Ogni unità attaccante partecipa all'attacco fornendo i priopri dadi al pool di lancio.
-* possono essere aggiunti fino a 3 dadi diversi dalle varie unità, ogni altro dado extra che verrebbe aggiunto che non entra nel pool si aggiunge +1 al risultato del dado più alto.
-eccezioni: i danni ranged non possono prendere +1
-se l'unità attaccata prende il bonus del +1 alla difesa, l'attaccante non può prendere il bonus di +1 all'attacco.
-* Se l'unità attaccata ha almeno un unità contro la quale non è stato dichiarato un attacco questo turno, +1 alla difesa
+* Durante il turno di attacco (Sia Ranged sia Melee) il Giocatore di turno dichiara tutte le unità che possono effettuare l'attacco e le unità bersaglio di ogni attacco.
+* Quando un unità dichiara un attacco contro un'altra unità, entrambe tirano i loro dadi, l'unità che farà il risultato più basso subirà i danni pari alla differenza dei risultati.
+* Se più unità dichiarano un attacco contro la stessa unità, tutti i dadi di queste unità verranno lanciati contemporaneamente e verrà considerato solo il valore più alto.
+In questo modo possono essere aggiunti i dadi di massimo 3 unità; per ogni ulteriore unità che partecipa all'attacco al risultato del dado verrà aggiunto "+1" per ogni unità (vale solo per il melee).
+* Se l'unità in difesa ha almeno un unità alleata in una delle caselle adiacenti verso la quale non è stato dichiarato un attacco in questa fase, al dado del difensore verrà aggiunto +1
 
 ### Tiro 
 * Per poter tirare ad un'unità nemica deve esserci una linea di vista non ostruita.
