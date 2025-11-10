@@ -1,4 +1,4 @@
-## Distribuzione
+# Distribuzione
 Dividerei le uscite in 
 * Pacchetto base: +- 10 unità ed un 1 Eroe
 * Espansione: 1-5 unità che si aggiungono in base alla forza/dimensioni della miniatrura.
@@ -12,13 +12,19 @@ Espansione:
 * 2 caccia (aerei)
 * 1 artiglieria fissa ed 1 truppa bazooka
 
-## Movimenti
+# Combattimento
+il giocatore di turno:
+* dichiara tutti gli attacchi ranged
+* muove le truppe
+* dichiara tutti gli attacchi melee
+
+# Movimenti
 il movimento dipende dalla modalità:
 * 1 pacchetto base : fino a 5 unità diverse possono muoversi nella fase di movimento.
 * 1 pacchetto base + espansioni: 5 unità + 1 unità ogni 2 espansioni.
 * 2+ pacchetti base: L'esercito viene diviso in pacchetti base, a turno ogni giocatore può muovere 5 unità di quel pacchetto base
 
-## Combattimenti
+## Combattimento
 * Ogni unità può effettuare un attacco da tiro o un combattimento da mischia, non entrambi nello stesso turno.
 * Se una unità è adiacente ad un nemico DEVE combattere in mischia, non può tirare.
 * Tutte le unità che possono effettuare un attacco  devono ATTACCARE (se rispettano i requisiti di gittata).
