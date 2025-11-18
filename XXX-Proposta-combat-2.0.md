@@ -24,7 +24,7 @@ I giocatori devono schierare lo stesso numero di GDC e lo stesso numero di compo
 
 
 # Turno di gioco
-Il turno di gioco si articola in tre fasi
+Il turno di gioco si articola in due fasi
 
 ## Fase 1: Movimento
 Per ogni GDC il giocatore di turno può muovere fino a ??? unità. Ogni unità può muoversi fino alla distanza massima definita nella sua scheda. 
@@ -34,36 +34,28 @@ Per ogni GDC il giocatore di turno può muovere fino a ??? unità. Ogni unità p
 >
 > Magari potremmo specificare il numero di unità come "parametro" dei GDC.
 
-## Fase 2: Combattimenti a distanza
-Ogni unità capace di farlo **può** effettuare un combattimento a distanza durante questa fase. Per effettuare un combattimento a distanza si deve:
-- Selezionare un bersaglio
-- Dichiarare immediatamente tutte le unità che intendono attaccare quel bersaglio a distanza
-- Effettuare i tiri di dado e assegnare i danni (vedi sezione apposita)
+## Fase 2: Combattimenti
+Ogni unità capace di farlo **può** effettuare un combattimento durante questa fase. Per effettuare un combattimento si deve:
+1. Selezionare un bersaglio
+2. Dichiarare immediatamente tutte le unità che intendono attaccare quel bersaglio. 
+   * Se una unità può utilizzare più armi si dovrà anche specificare l'arma in uso.
+   * Non sarà possibile dichiarare nuovi attaccanti per un bersaglio che è già stato selezionato in precedenza.
+3. Determinato il numero di attaccanti per un bersaglio, se è superiore a 3, questi verranno divisi in gruppi da 3.
+   * Tutti i gruppi dovranno avere 3 attaccanti tranne l'ultimo che potrà averne meno. 
 
-## Fase 3: Combattimenti ravvicinati
-Ogni unità che si trova in una casella adiacente a quella occupata da un nemico **può** effettuare un combattimento ravvicinato durante questa fase. Per effettuare il combattimento si deve:
-- Selezionare un bersaglio
-- Dichiarare immediatamente tutte le unità che intendono attaccare quel bersaglio
-- Effettuare i tiri di dado e assegnare i danni (vedi sezione apposita)
-
-# Combattimento
-## Flusso di base
-Quando si effettua un combattimento si procede come segue:
-1. Si determina il numero di attaccanti. 
-2. Se il numero di unità attaccanti è superiore a 3 gli attacchi vengono divisi in gruppi di attacchi di massimo 3 unità
-
-Per ogni gruppo di attacchi:
-1. Si lanciano i dadi degli attaccanti e si prende il risulato più alto applicando eventuali modificatori
-2. Si lanciano i dadi dei difensori e si prende il risulato più alto applicando eventuali modificatori
+A questo punto per ogni gruppo di attaccanti:
+1. Si lanciano i dadi degli attaccanti e si prende il risulato più alto, applicando eventuali modificatori
+2. Si lanciano i dadi del difensore e si prende il risulato più alto, applicando eventuali modificatori
 3. Si confrontano i risultati. 
    * Se il risultato degli attaccanti è superiore a quello del difensore il difensore subisce danni pari alla differenza dei risultati
-   * In caso contrario il danno viene subito da uno degli attaccanti (scelto dal giocatore in difesa).
+   * In caso contrario, se il difensore possiede un'arma la cui gittata gli permette di raggiungere almeno un attaccante, il danno viene subito da uno degli attaccanti in gittata (scelto dal giocatore in difesa).
 
 Una volta assegnato il danno ad una unità si deve sottrarre al valore la corazza dell'unità. Se il risultato è maggiore di 0 allora l'unità perde altrettanti punti vita. 
 
-## Altre regole 
-* Se il difensore si trova a contatto con un'unità alleata lancerà un dado extra per determinare il punteggio di difesa
+## Modificatori dei dadi
+* Se il difensore si trova a contatto con un'unità alleata lancerà un dado extra per determinare il punteggio di difesa. Il dado extra sarà uguale a quello di difesa dell'unità.
 * Se un'unità alleata si trova lungo la linea di tiro di un'unità che combatte a distanza i tiri dei dadi subiranno un modificatore di `-1` (cumulabile se sono presenti più unità)
+
 
 # Carte Abilità
 Prima di iniziare la partita i giocatori devono selezionare a caso le carte abilità che potranno utilizzare durante la partita. Le carte abilità possono essere utilizzate in qualsiasi momento a meno che la loro descrizione non specifici delle restrizioni. 
