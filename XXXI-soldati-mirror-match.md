@@ -28,7 +28,7 @@
 
 ## carte
 
-* Sparo a bruciapelo: range 1 da Eroe, CD 3. L'unità in difesa può utilizzare sempre e solo 1 Dado
+* Sparo a bruciapelo: range 1 da Eroe, CD 3. L'unità in difesa può utilizzare solo 1 Dado
 * Blitzkrieg: +2 Danno al prossimo dado in attacco 
 * Granata: Range 3 da unità alleata, ignora nemici ed amici per il range, D8, Ignora difesa unità bersaglio
 * Reroll
