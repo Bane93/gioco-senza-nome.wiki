@@ -1,3 +1,43 @@
+# Caratteristiche delle unità
+Ogni unità è definita dalle seguenti caratteristiche:
+* **Punti Vita (❤️)**: rappresentano il numero di danni che l'unità può sopportare prima di essere uccisa. Quando si riducono a 0 l'unità è stata uccisa e viene rimossa dal gioco. 
+* **Difesa (🎲)**: rappresenta il dado che l'unità lancia quando si sta difendendo. 
+* **Armatura (🛡️)**: rappresenta il valore da sottrarre ai danni subiti prima di scalare i punti vita.
+* **Movimento (👣)**: rappresenta il numero di caselle che l'unità può percorrere nella fase di movimento.
+
+Ogni unità porta con se una o più armi che può usare nella fase di combattimento. Ogni arma ha le seguenti caratteristiche
+* **Gittata (🏹)**: rappresenta il numero di caselle a cui l'arma può colpire. Alcune armi hanno una gittata minima, in questo caso l'arma non potrà essere usata contro nemici che si trovano più vicini della gittata minima.
+* **Attacco (🔫)**: dado da utilizzare per i tiri di attacco con quest'arma. 
+
+Infine le unità possono avere una o più abilità speciali (✨). La descrizione di ogni abilità contiene i dettagli sui suoi effetti. 
+
+## Esempi
+### Schütze (soldato) con fucile
+<table>
+   <thead><tr><th colspan="2">Unità</th><th colspan="2">Gewehr 1888</th></tr></thead>
+   <tbody>
+      <tr><td>❤️</td><td>1</td><td>🏹</td><td>3</td></tr>
+      <tr><td>🛡️</td><td>1</td><td>🔫</td><td>D6</td></tr>
+      <tr><td>🎲</td><td>D6</td><td></td><td></td></tr>
+      <tr><td>👣</td><td>4</td><td></td><td></td></tr>
+   </tbody>
+</table>
+
+### Maschinengewehr con MG42
+<table>
+   <thead><tr><th colspan="2">Unità</th><th colspan="2">MG-42</th><th colspan="2">Luger P08</th></tr></thead>
+   <tbody>
+      <tr><td>❤️</td><td>2</td><td>🏹</td><td>2-5</td><td>🏹</td><td>1</td></tr>
+      <tr><td>🛡️</td><td>1</td><td>🔫</td><td>D8</td><td>🔫</td><td>D4</td></tr>
+      <tr><td>🎲</td><td>D6</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>👣</td><td>4</td><td></td><td></td><td></td><td></td></tr>
+   </tbody>
+</table>
+
+* ✨: **Tempesta di fuoco (2)**: può effettuare 2 attacchi in un turno, ma deve dichiarare immediatamente la/le unità che intende attaccare (può attaccare 2 volte la stessa unità)
+* ✨: **Stazionario (MG-42)**: l'mg-42 non può essere usata se l'unità si è mossa in questo turno.
+
+
 # Preparazione del gioco
 TBD
 
@@ -45,12 +85,12 @@ Ogni unità capace di farlo **può** effettuare un combattimento durante questa 
 
 A questo punto per ogni gruppo di attaccanti:
 1. Si lanciano i dadi degli attaccanti e si prende il risulato più alto, applicando eventuali modificatori
-2. Si lanciano i dadi del difensore e si prende il risulato più alto, applicando eventuali modificatori
+2. Si lanciano i dadi del difensore e si prende il risulato più alto, applicando eventuali modificatori. 
 3. Si confrontano i risultati. 
    * Se il risultato degli attaccanti è superiore a quello del difensore il difensore subisce danni pari alla differenza dei risultati
    * In caso contrario, se il difensore possiede un'arma la cui gittata gli permette di raggiungere almeno un attaccante, il danno viene subito da uno degli attaccanti in gittata (scelto dal giocatore in difesa).
 
-Una volta assegnato il danno ad una unità si deve sottrarre al valore la corazza dell'unità. Se il risultato è maggiore di 0 allora l'unità perde altrettanti punti vita. 
+Una volta assegnato il danno ad una unità si deve sottrarre al valore la armatura dell'unità. Se il risultato è maggiore di 0 allora l'unità perde altrettanti punti vita. 
 
 ## Modificatori dei dadi
 * Se il difensore si trova a contatto con un'unità alleata lancerà un dado extra per determinare il punteggio di difesa. Il dado extra sarà uguale a quello di difesa dell'unità.
