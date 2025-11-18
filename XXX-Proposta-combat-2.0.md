@@ -8,6 +8,7 @@
 esempi Squadra:
 * Soldati tedesci base: 5 mitraglieri, 4 fucilieri, 1 mg ed EROE ufficiale tedesco.
 * Soldati americani: 3 mitraglieri, 5 fucilieri, 1 cecchino ed EROE ufficiale americano
+
 esempi Rinforzi:
 * 3 truppe lanciafiamme
 * 1 carro-armato
@@ -24,7 +25,7 @@ il giocatore di turno,  nel seguente ordine:
 il movimento dipende dalla dimensione dell'esercito:
 * 1 pacchetto base : fino a 5 unità diverse possono muoversi nella fase di movimento.
 * 1 Plotone: fino a 7 unità diverse possono muoversi nella fase di movimento.
-* 2+ Plotoni: I giocatori alternano il turno di un plotonone ogni turno, fino a 7 unità diverse di quel plotone e quando muore l'eroe di quel plotone il giocatore perde permanentemente quel turno.
+* 2+ Plotoni: I giocatori alternano il turno di un plotone ogni turno, fino a 7 unità diverse di quel plotone e quando muore l'eroe di quel plotone il giocatore perde permanentemente quel turno.
 
 ## Combattimento
 * Durante il turno di attacco, il giocatore attaccante sceglie l'unità che intende attaccare e tutte le unità che la attaccheranno (ogni unità attaccante deve rispettare i requisiti di gittata).
