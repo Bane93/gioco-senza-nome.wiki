@@ -80,6 +80,7 @@ Ogni unità capace di farlo **può** effettuare un combattimento durante questa 
 2. Dichiarare immediatamente tutte le unità che intendono attaccare quel bersaglio. 
    * Se una unità può utilizzare più armi si dovrà anche specificare l'arma in uso.
    * Non sarà possibile dichiarare nuovi attaccanti per un bersaglio che è già stato selezionato in precedenza.
+   * Per poter attaccare un bersaglio questo deve essere visibile all'attaccante. Un bersaglio è visibile se è possibile tracciare una linea di caselle fra l'attaccante e il difensore senza incontrare ostacoli o nemici.  
 3. Determinato il numero di attaccanti per un bersaglio, se è superiore a 3, questi verranno divisi in gruppi da 3.
    * Tutti i gruppi dovranno avere 3 attaccanti tranne l'ultimo che potrà averne meno. 
 
