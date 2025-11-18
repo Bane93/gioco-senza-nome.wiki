@@ -2,6 +2,8 @@
 
 ## unità
 
+5 mitraglieri, 4 fucilieri, 1 Maschinengewehr 42 ed EROE assaltatore.
+
 ### Sturmabteilung (mitragliatrice)
 | Punti Vita: | Armatura: | Dado: | Range | Movimento: |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -19,7 +21,7 @@
 | 2 | 1 | D8 | 2-5 | 2 |
 * Può effettuare 2 attacchi in un turno, ma deve dichiarare all'0inizio la/le unità che intende attaccare (può attaccare 2 volte la stessa unità)
 
-### Walther Stennes (Eroe mitragliatore-assaltatore)
+### Walther Stennes (Eroe assaltatore)
 | Punti Vita: | Armatura: | Dado: | Range | Movimento: |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 8 | 2 | D8 | 1-3 | 4 |
