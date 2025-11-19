@@ -17,7 +17,7 @@ Infine le unità possono avere una o più abilità speciali (✨). La descrizion
    <tbody>
       <tr><td>❤️</td><td>1</td><td>🏹</td><td>6</td></tr>
       <tr><td>🛡️</td><td>3</td><td>🔫</td><td>D6</td></tr>
-      <tr><td>👣</td><td>4</td><td></td><td></td></tr>
+      <tr><td>👣</td><td>3</td><td></td><td></td></tr>
    </tbody>
 </table>
 
