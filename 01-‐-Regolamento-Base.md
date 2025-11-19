@@ -1,0 +1,142 @@
+# Caratteristiche delle unità
+Ogni unità è definita dalle seguenti caratteristiche:
+* **Punti Vita (❤️)**: numero di danni che l'unità può sopportare prima di essere uccisa. Quando si riducono a 0 l'unità è stata uccisa e viene rimossa dal gioco. 
+* **Difesa (🛡️)**: dado da utilizzare per i tiri difensivi dell'unità
+* **Movimento (👣)**: numero di caselle che l'unità può percorrere nella fase di movimento.
+
+Ogni unità porta con se una o più armi che può usare nella fase di combattimento. Ogni arma ha le seguenti caratteristiche
+* **Gittata (🏹)**: rappresenta il numero di caselle a cui l'arma può colpire. Alcune armi hanno una gittata minima, in questo caso l'arma non potrà essere usata contro nemici che si trovano più vicini della gittata minima.
+* **Attacco (⚡)**: dado da utilizzare per i tiri di attacco con quest'arma. 
+
+Infine le unità possono avere una o più abilità speciali (✨). La descrizione di ogni abilità contiene i dettagli sui suoi effetti. 
+
+## Esempi
+### Schütze (soldato) con fucile
+<table>
+   <thead><tr><th colspan="2">Unità</th><th colspan="2">Gewehr 1888</th></tr></thead>
+   <tbody>
+      <tr><td>❤️</td><td>1</td><td>🏹</td><td>6</td></tr>
+      <tr><td>🛡️</td><td>D6</td><td>⚡</td><td>D6</td></tr>
+      <tr><td>👣</td><td>3</td><td></td><td></td></tr>
+   </tbody>
+</table>
+
+### Schütze (soldato) con mitraglietta
+<table>
+   <thead><tr><th colspan="2">Unità</th><th colspan="2">MP 40</th></tr></thead>
+   <tbody>
+      <tr><td>❤️</td><td>1</td><td>🏹</td><td>3</td></tr>
+      <tr><td>🛡️</td><td>D6</td><td>⚡</td><td>D6</td></tr>
+      <tr><td>👣</td><td>4</td><td></td><td></td></tr>
+   </tbody>
+</table>
+
+### Maschinengewehr con MG42
+<table>
+   <thead><tr><th colspan="2">Unità</th><th colspan="2">MG-42</th><th colspan="2">Luger P08</th></tr></thead>
+   <tbody>
+      <tr><td>❤️</td><td>2</td><td>🏹</td><td>2-5</td><td>🏹</td><td>1</td></tr>
+      <tr><td>🛡️</td><td>D6</td><td>⚡</td><td>D8</td><td>⚡</td><td>D4</td></tr>
+      <tr><td>👣</td><td>2</td><td></td><td></td><td></td><td></td></tr>
+   </tbody>
+</table>
+
+✨**Tempesta di fuoco (2)**: può effettuare 2 attacchi in un turno, ma deve dichiarare immediatamente la/le unità che intende attaccare (può attaccare 2 volte la stessa unità) 
+
+✨**Stazionario (MG-42)**: l'mg-42 non può essere usata se l'unità si è mossa in questo turno.
+
+### Walther Stennes (Eroe assaltatore)
+<table>
+   <thead><tr><th colspan="2">Unità</th><th colspan="2">Sturmgewehr 44</th></tr></thead>
+   <tbody>
+      <tr><td>❤️</td><td>3</td><td>🏹</td><td>3</td></tr>
+      <tr><td>🛡️</td><td>D6</td><td>⚡</td><td>D8</td></tr>
+      <tr><td>👣</td><td>4</td><td></td><td></td></tr>
+   </tbody>
+</table>
+
+# Preparazione del gioco
+All'inizio della partita si lancia una moneta per determinare quale sarà primo giocatore a piazzare le prime 3 unità nella sua area di schieramento. Successivamente ogni giocatore posizionerà 3 unità alla volta alternandosi fino a terminare le unità disponibili.
+
+Terminato lo schieramento il giocatore che ha schierato per secondo inizia il proprio turno. 
+
+# Gruppi di combattimento
+Le unità controllate da un giocatore vengono raggruppate in "Gruppi di combattimento" (GDC). Ogni GDC è composto da un numero predeterminato di unità in modo da rendere il gioco quanto più possibile bilanciato. 
+
+Ogni GDC è formato da:
+* Un gruppo base: circa 10 unità di fanteria (o equivalenti) ed un singolo eroe. 
+* Uno o più rinforzo: da 1 a 5 unità di vario tipo. (es. cavalleria, veicolo, gigante ecc.)
+
+I giocatori devono schierare lo stesso numero di GDC e lo stesso numero di componenti che li formano. 
+
+> [!WARNING]
+> Come facciamo a bilanciare la cosa? Se ad esempio un rinforzo può essere un aereo da caccia quanta roba dobbiamo mettere di fanteria per bilanciarla? Forse un sistema a punti sarebbe più intuitivo (ogni gruppo ha un punteggio associato e i giocatori devono giocare a parità di punti
+
+## Esempio
+> Paolo (che gioca con la Wehrmacht) schiera:
+> - Un gruppo base formato da 3 mitraglieri, 7 fucilieri e un ufficiale delle SS
+> - Un rinforzo formato da 2 mitragliatrici MG45
+>
+> Marco (United States Army) schiera:
+> - Un gruppo base formato da 3 mitraglieri, 7 fucilieri e un Sergeant
+> - Un rinforzo formato da 2 checchini armati di M1903A1 con ottica
+
+
+# Turno di gioco
+Il turno di gioco si articola in due fasi
+
+## Fase 1: Movimento
+Per ogni GDC il giocatore di turno può muovere fino a 5 unità. Ogni unità può muoversi fino alla distanza massima definita nella sua scheda. 
+
+> [!WARNING]
+> Qui il numero di unità da muovere è un pò spinoso. Se schiero unità molto forti e poco numerose mi ritroverei ad avere un grosso vantaggio di mobilità rispetto a un esercito più numeroso. Legare il numero di unità muovibili ai GDC sicuramente può velocizzare la partita ma non risolve il problema. 
+>
+> Magari potremmo specificare il numero di unità come "parametro" dei GDC.
+
+## Fase 2: Combattimenti
+Ogni unità capace di farlo **può** effettuare un combattimento durante questa fase. Per effettuare un combattimento si deve:
+1. Selezionare un bersaglio
+2. Dichiarare immediatamente tutte le unità che intendono attaccare quel bersaglio. 
+   * Se una unità può utilizzare più armi si dovrà anche specificare l'arma in uso.
+   * Non sarà possibile dichiarare nuovi attaccanti per un bersaglio che è già stato selezionato in precedenza.
+   * Per poter attaccare un bersaglio questo deve essere visibile all'attaccante. Un bersaglio è visibile se è possibile tracciare una linea di caselle fra l'attaccante e il difensore senza incontrare ostacoli o nemici.  
+3. Determinato il numero di attaccanti per un bersaglio, se è superiore a 3, questi verranno divisi in gruppi da 3.
+   * Tutti i gruppi dovranno avere 3 attaccanti tranne l'ultimo che potrà averne meno. 
+
+A questo punto per ogni gruppo di attaccanti:
+1. Si lanciano i dadi degli attaccanti applicando eventuali modificatori
+2. Si lanciano i dadi del difensore e si prende il risulato più alto, applicando eventuali modificatori. 
+3. Si confrontano i risultati, per ogni dado degli attaccanti con un risultato superiore al risultato del difensore viene conteggiata una ferita.
+4. Per ogni ferita conteggiata il difensore perde un punto vita. 
+
+## Altre regole relative al combattimento
+* Se il difensore si trova a contatto con un'unità alleata otterrà un modificatore di `+1` al proprio tiro difensivo
+* Se all'interno della linea di vista di un'unità sono presenti unità alleate la gittata dell'attacco viene ridotta di 1 per ogni alleato presente. 
+* Quando un effetto causa danni contemporanei su più unità i modificatori verranno calcolati prima di lanciare i dadi e saranno gli stessi per tutti gli attacchi. 
+
+
+# Carte Abilità
+Prima di iniziare la partita i giocatori devono selezionare a caso le carte abilità che potranno utilizzare durante la partita. Le carte abilità possono essere utilizzate in qualsiasi momento a meno che la loro descrizione non specifici delle restrizioni. 
+
+Da definire quante carte si prendono.
+
+## Carte Eroe
+### Sparo a bruciapelo
+Quando viene utilizzata l'eroe può, invece che combattere normalmente, attacare una unità che si trova in una casella adiacente. A questo attacco non si applica alcun modificatore migliorativo del tiro difensivo. 
+
+Utilizzabile una volta ogni 3 turni. 
+
+### Blitzkrieg
+Da utilizzare nel propio turno durante il combattimento. Quando viene utilizzata il giocatore può decidere di assegnare un modificatore di `+2` ad un tiro di attacco. 
+
+Utilizzabile una volta per partita
+
+## Carte Esercito
+### Granata
+Una unità di fanteria, invece che combattere normalmente, può lanciare una granata che colpisce tutte le unità presenti in un'area triangolare di 3 caselle posizionata dall'attaccante. Una delle caselle della granata deve trovarsi entro un distanza di 3 caselle dall'unità che usa l'abilità. 
+
+Ogni unità colpita subisce un attacco con un dado D6. Utilizzabile una volta per partita
+
+## Carte Generiche
+### Reroll
+Una volta per partita il giocatore può decidere di rilanciare un dado. Una volta rilanciato deve accettare il nuovo risultato, anche se peggiore. 
