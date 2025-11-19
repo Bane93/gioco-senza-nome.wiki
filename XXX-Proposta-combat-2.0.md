@@ -1,8 +1,7 @@
 # Caratteristiche delle unità
 Ogni unità è definita dalle seguenti caratteristiche:
 * **Punti Vita (❤️)**: rappresentano il numero di danni che l'unità può sopportare prima di essere uccisa. Quando si riducono a 0 l'unità è stata uccisa e viene rimossa dal gioco. 
-* **Difesa (🎲)**: rappresenta il dado che l'unità lancia quando si sta difendendo. 
-* **Armatura (🛡️)**: rappresenta il valore da sottrarre ai danni subiti prima di scalare i punti vita.
+* **Armatura (🛡️)**: rappresenta il valore da superare per infliggere danni all'unità.
 * **Movimento (👣)**: rappresenta il numero di caselle che l'unità può percorrere nella fase di movimento.
 
 Ogni unità porta con se una o più armi che può usare nella fase di combattimento. Ogni arma ha le seguenti caratteristiche
@@ -16,9 +15,18 @@ Infine le unità possono avere una o più abilità speciali (✨). La descrizion
 <table>
    <thead><tr><th colspan="2">Unità</th><th colspan="2">Gewehr 1888</th></tr></thead>
    <tbody>
+      <tr><td>❤️</td><td>1</td><td>🏹</td><td>6</td></tr>
+      <tr><td>🛡️</td><td>3</td><td>🔫</td><td>D6</td></tr>
+      <tr><td>👣</td><td>4</td><td></td><td></td></tr>
+   </tbody>
+</table>
+
+### Schütze (soldato) con mitraglietta
+<table>
+   <thead><tr><th colspan="2">Unità</th><th colspan="2">MP 40</th></tr></thead>
+   <tbody>
       <tr><td>❤️</td><td>1</td><td>🏹</td><td>3</td></tr>
-      <tr><td>🛡️</td><td>1</td><td>🔫</td><td>D6</td></tr>
-      <tr><td>🎲</td><td>D6</td><td></td><td></td></tr>
+      <tr><td>🛡️</td><td>4</td><td>🔫</td><td>D6</td></tr>
       <tr><td>👣</td><td>4</td><td></td><td></td></tr>
    </tbody>
 </table>
@@ -28,8 +36,7 @@ Infine le unità possono avere una o più abilità speciali (✨). La descrizion
    <thead><tr><th colspan="2">Unità</th><th colspan="2">MG-42</th><th colspan="2">Luger P08</th></tr></thead>
    <tbody>
       <tr><td>❤️</td><td>2</td><td>🏹</td><td>2-5</td><td>🏹</td><td>1</td></tr>
-      <tr><td>🛡️</td><td>1</td><td>🔫</td><td>D8</td><td>🔫</td><td>D4</td></tr>
-      <tr><td>🎲</td><td>D6</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>🛡️</td><td>3</td><td>🔫</td><td>D8</td><td>🔫</td><td>D4</td></tr>
       <tr><td>👣</td><td>4</td><td></td><td></td><td></td><td></td></tr>
    </tbody>
 </table>
